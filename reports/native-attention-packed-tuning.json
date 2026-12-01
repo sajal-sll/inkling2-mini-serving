@@ -1,0 +1,556 @@
+{
+  "run_id": "29bc8511916e4f4fbfd890ab9c59aa45",
+  "screen_run_id": "466a24b8b77749dbbb31e4ff8fd08f2c",
+  "counter_run_id": "b001efa440314fabb304fc5bbcb1badd",
+  "winner": "packed-m64n64w4",
+  "config": {
+    "packed_v": true,
+    "block_m": 64,
+    "block_n": 64,
+    "warps": 4
+  },
+  "screen": [
+    {
+      "name": "baseline",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 6.832672119140625,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 97.26284790039062,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "packed",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 6.052351951599121,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 85.76249694824219,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "transposed-packed",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 7.21449613571167,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 103.88339233398438,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "m64n64w4",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 8.184576034545898,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 122.02899169921875,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "m64n64w8",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 10.679583549499512,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 159.39398193359375,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "m128n64w4",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 8.105216026306152,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 112.04806518554688,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "m64n128w4",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 8.621472358703613,
+          "relative_rmse": 0.024248477071523666,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 126.14230346679688,
+          "relative_rmse": 0.02455063723027706,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "m128n128w8",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 7.161471843719482,
+          "relative_rmse": 0.024248477071523666,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 100.28067016601562,
+          "relative_rmse": 0.02455063723027706,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "packed-m64n64w4",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 4.80182409286499,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 69.00220489501953,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    },
+    {
+      "name": "transposed-packed-m64n64w4",
+      "status": "measured",
+      "cases": [
+        {
+          "query_length": 8192,
+          "native_fp8_math_ms": 9.727295875549316,
+          "relative_rmse": 0.02423735149204731,
+          "finite": true,
+          "lse_max_abs": 0.011921528726816177
+        },
+        {
+          "query_length": 32768,
+          "native_fp8_math_ms": 141.3363800048828,
+          "relative_rmse": 0.024540245532989502,
+          "finite": true,
+          "lse_max_abs": 0.016090266406536102
+        }
+      ]
+    }
+  ],
+  "steady": [
+    {
+      "name": "baseline",
+      "length": 8192,
+      "relative_rmse": 0.02423735149204731,
+      "bf16_ms": 5.538009702566579,
+      "bf16_range_ms": [
+        5.537726571941903,
+        5.538054907782961
+      ],
+      "bf16_useful_matmul_tflops": 148.82664378834266,
+      "bf16_matmul_mfu": 0.15048194518538185,
+      "bf16_mean_power_w": 492.5984210526316,
+      "bf16_mean_gpu_utilization": 100.0,
+      "bf16_mean_sm_clock_mhz": 1980.0,
+      "fp8_ms": 6.736164072535982,
+      "fp8_range_ms": [
+        6.736006717553875,
+        6.736387552350959
+      ],
+      "fp8_useful_matmul_tflops": 122.3643737471091,
+      "fp8_matmul_mfu": 0.061831416749423496,
+      "fp8_mean_power_w": 415.14944444444444,
+      "fp8_mean_gpu_utilization": 100.0,
+      "fp8_mean_sm_clock_mhz": 1980.0
+    },
+    {
+      "name": "baseline",
+      "length": 32768,
+      "relative_rmse": 0.024540245532989502,
+      "bf16_ms": 79.76034686748798,
+      "bf16_range_ms": [
+        79.7599834735577,
+        79.76053185096154
+      ],
+      "bf16_useful_matmul_tflops": 165.40556233349253,
+      "bf16_matmul_mfu": 0.16724526019564462,
+      "bf16_mean_power_w": 497.92105263157896,
+      "bf16_mean_gpu_utilization": 100.0,
+      "bf16_mean_sm_clock_mhz": 1980.0,
+      "fp8_ms": 97.71260209517045,
+      "fp8_range_ms": [
+        97.71083651455966,
+        97.71534090909091
+      ],
+      "fp8_useful_matmul_tflops": 135.01683066985092,
+      "fp8_matmul_mfu": 0.06822477547743856,
+      "fp8_mean_power_w": 413.27526315789476,
+      "fp8_mean_gpu_utilization": 100.0,
+      "fp8_mean_sm_clock_mhz": 1980.0
+    },
+    {
+      "name": "packed-m64n64w4",
+      "length": 8192,
+      "relative_rmse": 0.02423735149204731,
+      "bf16_ms": 5.543533392637474,
+      "bf16_range_ms": [
+        5.543448702143042,
+        5.543588020788372
+      ],
+      "bf16_useful_matmul_tflops": 148.68631226624296,
+      "bf16_matmul_mfu": 0.15034005284756619,
+      "bf16_mean_power_w": 509.6066666666667,
+      "bf16_mean_gpu_utilization": 100.0,
+      "bf16_mean_sm_clock_mhz": 1980.0,
+      "fp8_ms": 4.744026144307936,
+      "fp8_range_ms": [
+        4.743823128288956,
+        4.74403701167536
+      ],
+      "fp8_useful_matmul_tflops": 173.73118444498337,
+      "fp8_matmul_mfu": 0.08778735949721242,
+      "fp8_mean_power_w": 595.6027777777778,
+      "fp8_mean_gpu_utilization": 100.0,
+      "fp8_mean_sm_clock_mhz": 1980.0
+    },
+    {
+      "name": "packed-m64n64w4",
+      "length": 32768,
+      "relative_rmse": 0.024540245532989502,
+      "bf16_ms": 79.84801917442908,
+      "bf16_range_ms": [
+        79.84504817082332,
+        79.84922673152043
+      ],
+      "bf16_useful_matmul_tflops": 165.22536199186953,
+      "bf16_matmul_mfu": 0.16706305560350812,
+      "bf16_mean_power_w": 509.0957894736842,
+      "bf16_mean_gpu_utilization": 100.0,
+      "bf16_mean_sm_clock_mhz": 1980.0,
+      "fp8_ms": 69.3509794108073,
+      "fp8_range_ms": [
+        69.34936157226562,
+        69.35219930013021
+      ],
+      "fp8_useful_matmul_tflops": 190.22878452422222,
+      "fp8_matmul_mfu": 0.09612369101779798,
+      "fp8_mean_power_w": 591.8873684210527,
+      "fp8_mean_gpu_utilization": 100.0,
+      "fp8_mean_sm_clock_mhz": 1980.0
+    }
+  ],
+  "counters": [
+    {
+      "metric": "gpu__time_duration.sum",
+      "label": "Profiled kernel duration",
+      "unit": "ms",
+      "values": {
+        "baseline": 99.601984,
+        "packed": 88.367072,
+        "packed-m64n64w4": 70.619488
+      }
+    },
+    {
+      "metric": "launch__registers_per_thread",
+      "label": "Registers per thread",
+      "unit": "register/thread",
+      "values": {
+        "baseline": 242.0,
+        "packed": 254.0,
+        "packed-m64n64w4": 254.0
+      }
+    },
+    {
+      "metric": "launch__shared_mem_per_block",
+      "label": "Shared memory per block",
+      "unit": "Kbyte/block",
+      "values": {
+        "baseline": 66.56,
+        "packed": 66.56,
+        "packed-m64n64w4": 41.984
+      }
+    },
+    {
+      "metric": "sm__warps_active.avg.pct_of_peak_sustained_active",
+      "label": "Achieved warp occupancy",
+      "unit": "%",
+      "values": {
+        "baseline": 12.499648,
+        "packed": 12.49956,
+        "packed-m64n64w4": 12.447881
+      }
+    },
+    {
+      "metric": "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+      "label": "Tensor pipeline active",
+      "unit": "%",
+      "values": {
+        "baseline": 6.900251,
+        "packed": 7.832862,
+        "packed-m64n64w4": 9.661148
+      }
+    },
+    {
+      "metric": "smsp__warps_eligible.avg.per_cycle_active",
+      "label": "Eligible warps per scheduler cycle",
+      "unit": "warp",
+      "values": {
+        "baseline": 0.559549,
+        "packed": 0.682068,
+        "packed-m64n64w4": 0.803864
+      }
+    },
+    {
+      "metric": "smsp__issue_active.avg.pct_of_peak_sustained_active",
+      "label": "Issue active",
+      "unit": "%",
+      "values": {
+        "baseline": 37.236876,
+        "packed": 44.912484,
+        "packed-m64n64w4": 57.584403
+      }
+    },
+    {
+      "metric": "dram__bytes.sum.per_second",
+      "label": "DRAM throughput",
+      "unit": "Gbyte/s",
+      "values": {
+        "baseline": 46.98569,
+        "packed": 52.932814,
+        "packed-m64n64w4": 66.208145
+      }
+    },
+    {
+      "metric": "lts__t_sector_hit_rate.pct",
+      "label": "L2 hit rate",
+      "unit": "%",
+      "values": {
+        "baseline": 90.36493,
+        "packed": 90.301045,
+        "packed-m64n64w4": 94.869477
+      }
+    },
+    {
+      "metric": "l1tex__throughput.avg.pct_of_peak_sustained_elapsed",
+      "label": "L1/TEX throughput",
+      "unit": "%",
+      "values": {
+        "baseline": 54.407899,
+        "packed": 49.113325,
+        "packed-m64n64w4": 50.195399
+      }
+    },
+    {
+      "metric": "l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum",
+      "label": "Shared-store bank conflicts",
+      "unit": "",
+      "values": {
+        "baseline": 5756708904.0,
+        "packed": 2467148625.0,
+        "packed-m64n64w4": 146150311.0
+      }
+    },
+    {
+      "metric": "smsp__inst_executed_op_ldsm.sum",
+      "label": "Shared-memory load instructions",
+      "unit": "inst",
+      "values": {
+        "baseline": 411189248.0,
+        "packed": 411189248.0,
+        "packed-m64n64w4": 410415104.0
+      }
+    },
+    {
+      "metric": "smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio",
+      "label": "MIO throttle per issued instruction",
+      "unit": "inst",
+      "values": {
+        "baseline": 1.414611,
+        "packed": 0.504098,
+        "packed-m64n64w4": 0.108689
+      }
+    },
+    {
+      "metric": "derived__local_spilling_requests",
+      "label": "Local spill requests",
+      "unit": "",
+      "values": {
+        "baseline": 0.0,
+        "packed": 0.0,
+        "packed-m64n64w4": 0.0
+      }
+    },
+    {
+      "metric": "l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum",
+      "label": "Global-load sectors",
+      "unit": "sector",
+      "values": {
+        "baseline": 2559366016.0,
+        "packed": 2559366016.0,
+        "packed-m64n64w4": 4300339904.0
+      }
+    },
+    {
+      "metric": "smsp__sass_inst_executed_op_global_ld.sum",
+      "label": "Executed global-load instructions",
+      "unit": "inst",
+      "values": {
+        "baseline": 208415104.0,
+        "packed": 157016448.0,
+        "packed-m64n64w4": 259437184.0
+      }
+    },
+    {
+      "metric": "smsp__average_warps_issue_stalled_long_scoreboard_per_issue_active.ratio",
+      "label": "Long-scoreboard stalls per issued instruction",
+      "unit": "inst",
+      "values": {
+        "baseline": 0.601338,
+        "packed": 0.358844,
+        "packed-m64n64w4": 0.302091
+      }
+    }
+  ],
+  "stores": {
+    "baseline": {
+      "STS.64": {
+        "instructions": 8,
+        "excessive": 0,
+        "actual": 1599488,
+        "ideal": 1599488
+      },
+      "STS.128": {
+        "instructions": 31,
+        "excessive": 0,
+        "actual": 1241165312,
+        "ideal": 1241165312
+      },
+      "STS.U8": {
+        "instructions": 32,
+        "excessive": 5756649472,
+        "actual": 6579027968,
+        "ideal": 822378496
+      },
+      "STS": {
+        "instructions": 4,
+        "excessive": 0,
+        "actual": 399872,
+        "ideal": 399872
+      }
+    },
+    "packed": {
+      "STS.64": {
+        "instructions": 8,
+        "excessive": 0,
+        "actual": 1599488,
+        "ideal": 1599488
+      },
+      "STS.128": {
+        "instructions": 31,
+        "excessive": 0,
+        "actual": 1241165312,
+        "ideal": 1241165312
+      },
+      "STS.U8": {
+        "instructions": 32,
+        "excessive": 2467135488,
+        "actual": 3289513984,
+        "ideal": 822378496
+      },
+      "STS": {
+        "instructions": 4,
+        "excessive": 0,
+        "actual": 399872,
+        "ideal": 399872
+      }
+    },
+    "packed-m64n64w4": {
+      "STS.64": {
+        "instructions": 10,
+        "excessive": 0,
+        "actual": 1998080,
+        "ideal": 1998080
+      },
+      "STS.128": {
+        "instructions": 35,
+        "excessive": 0,
+        "actual": 1649253120,
+        "ideal": 1649253120
+      }
+    }
+  }
+}

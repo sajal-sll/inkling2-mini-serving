@@ -1,0 +1,342 @@
+{
+  "bf16": {
+    "by_store_instruction": {
+      "STS.128": {
+        "instructions": 45,
+        "excessive_wavefronts": 822378496.0,
+        "actual_wavefronts": 2888321536.0,
+        "ideal_wavefronts": 2065943040.0
+      },
+      "LDGSTS.E.BYPASS.128": {
+        "instructions": 8,
+        "excessive_wavefronts": 0.0,
+        "actual_wavefronts": 412788736.0,
+        "ideal_wavefronts": 412788736.0
+      },
+      "STS": {
+        "instructions": 4,
+        "excessive_wavefronts": 0.0,
+        "actual_wavefronts": 399872.0,
+        "ideal_wavefronts": 399872.0
+      }
+    },
+    "hot_stores": [
+      {
+        "address": "0x2ba303002fe0",
+        "instruction": "STS.128 [R169+UR54+0x8000], R92",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba303003030",
+        "instruction": "STS.128 [R169+UR54+0x9000], R96",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba3030031d0",
+        "instruction": "STS.128 [R168+UR54+0x8000], R88",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba303003200",
+        "instruction": "STS.128 [R168+UR54+0x9000], R92",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba303006030",
+        "instruction": "STS.128 [R169+UR54+0x8000], R88",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba303006040",
+        "instruction": "STS.128 [R169+UR54+0x9000], R96",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba303006050",
+        "instruction": "STS.128 [R168+UR54+0x8000], R92",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      },
+      {
+        "address": "0x2ba303006060",
+        "instruction": "STS.128 [R168+UR54+0x9000], R100",
+        "excessive_wavefronts": 102797312.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 102797312.0
+      }
+    ]
+  },
+  "fp8": {
+    "by_store_instruction": {
+      "STS.64": {
+        "instructions": 8,
+        "excessive_wavefronts": 0.0,
+        "actual_wavefronts": 1599488.0,
+        "ideal_wavefronts": 1599488.0
+      },
+      "STS.128": {
+        "instructions": 31,
+        "excessive_wavefronts": 0.0,
+        "actual_wavefronts": 1241165312.0,
+        "ideal_wavefronts": 1241165312.0
+      },
+      "LDGSTS.E.BYPASS.128": {
+        "instructions": 4,
+        "excessive_wavefronts": 0.0,
+        "actual_wavefronts": 206394368.0,
+        "ideal_wavefronts": 206394368.0
+      },
+      "STS.U8": {
+        "instructions": 32,
+        "excessive_wavefronts": 5756649472.0,
+        "actual_wavefronts": 6579027968.0,
+        "ideal_wavefronts": 822378496.0
+      },
+      "STS": {
+        "instructions": 4,
+        "excessive_wavefronts": 0.0,
+        "actual_wavefronts": 399872.0,
+        "ideal_wavefronts": 399872.0
+      }
+    },
+    "hot_stores": [
+      {
+        "address": "0x2b4463008720",
+        "instruction": "STS.U8 [R185+UR12+0x8000], R24",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008730",
+        "instruction": "STS.U8 [R185+UR12+0x8040], R26",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008740",
+        "instruction": "STS.U8 [R185+UR12+0x8120], R28",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008750",
+        "instruction": "STS.U8 [R185+UR12+0x8160], R30",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008760",
+        "instruction": "STS.U8 [R185+UR12+0x8200], R32",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008770",
+        "instruction": "STS.U8 [R185+UR12+0x8240], R34",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008780",
+        "instruction": "STS.U8 [R185+UR12+0x8320], R36",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008790",
+        "instruction": "STS.U8 [R185+UR12+0x8360], R38",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630087a0",
+        "instruction": "STS.U8 [R185+UR12+0x8020], R40",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630087b0",
+        "instruction": "STS.U8 [R185+UR12+0x8060], R42",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630087c0",
+        "instruction": "STS.U8 [R185+UR12+0x8100], R44",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630087d0",
+        "instruction": "STS.U8 [R185+UR12+0x8140], R46",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630087e0",
+        "instruction": "STS.U8 [R185+UR12+0x8220], R48",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630087f0",
+        "instruction": "STS.U8 [R185+UR12+0x8260], R50",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008800",
+        "instruction": "STS.U8 [R185+UR12+0x8300], R52",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008810",
+        "instruction": "STS.U8 [R185+UR12+0x8340], R54",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008820",
+        "instruction": "STS.U8 [R184+UR12+0x8000], R25",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008830",
+        "instruction": "STS.U8 [R184+UR12+0x8040], R27",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008840",
+        "instruction": "STS.U8 [R184+UR12+0x8120], R29",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008850",
+        "instruction": "STS.U8 [R184+UR12+0x8160], R53",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008860",
+        "instruction": "STS.U8 [R184+UR12+0x8200], R31",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008870",
+        "instruction": "STS.U8 [R184+UR12+0x8240], R33",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008880",
+        "instruction": "STS.U8 [R184+UR12+0x8320], R35",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008890",
+        "instruction": "STS.U8 [R184+UR12+0x8360], R55",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630088a0",
+        "instruction": "STS.U8 [R184+UR12+0x8020], R37",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630088b0",
+        "instruction": "STS.U8 [R184+UR12+0x8060], R39",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630088c0",
+        "instruction": "STS.U8 [R184+UR12+0x8100], R41",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630088d0",
+        "instruction": "STS.U8 [R184+UR12+0x8140], R65",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630088e0",
+        "instruction": "STS.U8 [R184+UR12+0x8220], R43",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b44630088f0",
+        "instruction": "STS.U8 [R184+UR12+0x8260], R45",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008900",
+        "instruction": "STS.U8 [R184+UR12+0x8300], R47",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      },
+      {
+        "address": "0x2b4463008910",
+        "instruction": "STS.U8 [R184+UR12+0x8340], R67",
+        "excessive_wavefronts": 179895296.0,
+        "actual_wavefronts": 205594624.0,
+        "ideal_wavefronts": 25699328.0
+      }
+    ]
+  }
+}

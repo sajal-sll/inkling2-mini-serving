@@ -1,0 +1,17 @@
+{
+  "artifact_volume": "inkling2-mini-benchmark",
+  "artifact_root": "results/<run_id>",
+  "hardware": "H100 80GB; one GPU per benchmark/counter campaign",
+  "native_attention_counters": "7a63d5236851441d9b2a07d0e7fa1c21",
+  "transposed_v_timing": "98f60c1d7c9a466ca20bf86008557942",
+  "transposed_v_counters": "8bfdb1831c754587a38d279b4b71b801",
+  "packed_load_screen": "466a24b8b77749dbbb31e4ff8fd08f2c",
+  "packed_load_steady": "29bc8511916e4f4fbfd890ab9c59aa45",
+  "packed_load_counters": "b001efa440314fabb304fc5bbcb1badd",
+  "expanded_prefill": "4a5f51207e7c42b5a6955a393ccbb95c",
+  "expanded_structure": "6d0c419c889f43aeaa279decf0497b93",
+  "decode_screen": "bdfac2b062f14250a72ceeaad37e8e2c",
+  "decode_completed": "35694f80054d442b82b373ac3fa2c0b7",
+  "interior_and_tma_counters": "e80d4df0fad54fb096388fb45b305a3f",
+  "notes": "Screen runs may end at validation checks subsequently corrected against the unchanged baseline or classified by emitted instructions; see the completed campaign reports. These are not production-serving throughput measurements. Raw artifacts require access to the original Modal account."
+}

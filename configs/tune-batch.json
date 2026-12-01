@@ -1,0 +1,43 @@
+{
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "input_lengths": [
+    512,
+    2048,
+    8192,
+    32768,
+    65536,
+    131072
+  ],
+  "output_lengths": [
+    512
+  ],
+  "concurrencies": [
+    1,
+    8,
+    16,
+    32
+  ],
+  "requests": 128,
+  "repeats": 1,
+  "seed": 42,
+  "max_model_len": 131584,
+  "max_num_seqs": 64,
+  "max_num_batched_tokens": 2048,
+  "gpu_memory_utilization": 0.9,
+  "request_timeout_s": 600,
+  "run_timeout_s": 7200,
+  "warmup_requests": 4,
+  "prefix_caching": false,
+  "speculative_tokens": 0,
+  "temperature": 0.0,
+  "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "screening": true,
+  "reasoning_effort": "high",
+  "omp_num_threads": 1,
+  "measure_input_lengths": [
+    2048,
+    32768,
+    131072
+  ]
+}

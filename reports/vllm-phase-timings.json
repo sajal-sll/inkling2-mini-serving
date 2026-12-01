@@ -1,0 +1,3121 @@
+[
+  {
+    "trace": "results/4ec0a1b7a68e4f95bba7774ab138ceae/raw/traces/dp0_pp0_tp0_dcp0_ep0_rank0.1796152886581333257.pt.trace.json.gz",
+    "kernel_count": 111448,
+    "summed_kernel_ms": 1263.4066980000036,
+    "gpu_trace_span_ms": 1266.388826171875,
+    "gpu_active_union_ms": 1236.4088291015626,
+    "gpu_active_fraction": 0.97632638850665,
+    "categories": {
+      "expert_gemm": {
+        "ms": 589.9514719999992,
+        "percent_kernel_time": 46.69529399629615
+      },
+      "other_gemm_and_reduction": {
+        "ms": 270.05505699999367,
+        "percent_kernel_time": 21.375148432210775
+      },
+      "attention_core": {
+        "ms": 175.77012900000045,
+        "percent_kernel_time": 13.912394898511135
+      },
+      "short_convolution": {
+        "ms": 58.45360300000044,
+        "percent_kernel_time": 4.6266655933147725
+      },
+      "expert_routing_dispatch_activation": {
+        "ms": 56.62060600000141,
+        "percent_kernel_time": 4.481581907839565
+      },
+      "normalization_and_residual": {
+        "ms": 44.02094300000079,
+        "percent_kernel_time": 3.4843050198868477
+      },
+      "sampling_and_logprobs": {
+        "ms": 30.64210199999988,
+        "percent_kernel_time": 2.4253553545748097
+      },
+      "attention_prologue_cache_write": {
+        "ms": 24.20083900000004,
+        "percent_kernel_time": 1.9155224551453163
+      },
+      "unclassified": {
+        "ms": 13.69194699999983,
+        "percent_kernel_time": 1.0837323422200025
+      }
+    },
+    "kernels": [
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 327.9748920000017,
+        "percent_kernel_time": 25.959565713811088,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 189.30399300000033,
+        "percent_kernel_time": 14.983614801130317,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_rel_attention_kernel",
+        "ms": 173.2874260000007,
+        "percent_kernel_time": 13.715886283832273,
+        "category": "attention_core"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 47.623324000000004,
+        "percent_kernel_time": 3.7694373534182315,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 38.422909999999995,
+        "percent_kernel_time": 3.041214682558212,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_splitK_TNT",
+        "ms": 38.35532799999999,
+        "percent_kernel_time": 3.0358654945171017,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_4x2_h_bz_TNT",
+        "ms": 33.97995900000009,
+        "percent_kernel_time": 2.6895503287889007,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x16_64x11_4x1_v_bz_TNT",
+        "ms": 33.47224800000009,
+        "percent_kernel_time": 2.649364456669993,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tss_512x16_64x3_2x1_v_bz_TNT",
+        "ms": 33.231059,
+        "percent_kernel_time": 2.6302740877189734,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_1x2_h_bz_TNT",
+        "ms": 28.04950500000014,
+        "percent_kernel_time": 2.2201485115128037,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 25.049263,
+        "percent_kernel_time": 1.9826761279367482,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_k_group_kernel",
+        "ms": 24.364670000000256,
+        "percent_kernel_time": 1.92848985513295,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_attn_prologue_kernel",
+        "ms": 24.20083900000004,
+        "percent_kernel_time": 1.9155224551453163,
+        "category": "attention_prologue_cache_write"
+      },
+      {
+        "name": "_blend_rms_norm_kernel",
+        "ms": 19.001614000000064,
+        "percent_kernel_time": 1.5039982002691592,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 18.548935000000007,
+        "percent_kernel_time": 1.4681681701833083,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_topk_log_softmax_kernel",
+        "ms": 18.290760999999996,
+        "percent_kernel_time": 1.4477334202006853,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 18.272665000000003,
+        "percent_kernel_time": 1.4463011023232641,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_attn_res_row_kernel",
+        "ms": 15.425218000000063,
+        "percent_kernel_time": 1.2209226074563695,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)",
+        "ms": 14.508071000000154,
+        "percent_kernel_time": 1.148329435245729,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_select_kernel",
+        "ms": 13.867374999999889,
+        "percent_kernel_time": 1.0976176572399214,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, __nv_bfloat16, float, __nv_bfloat16, false, float, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, __nv_bfloat16 const*, float*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, float const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+        "ms": 13.561965999999995,
+        "percent_kernel_time": 1.0734442061664577,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_1x1_h_bz_splitK_TNT",
+        "ms": 10.828477999999949,
+        "percent_kernel_time": 0.8570856888080166,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_swiglu_kernel",
+        "ms": 10.669282000000022,
+        "percent_kernel_time": 0.8444851540592349,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_combine_kernel",
+        "ms": 10.537485000000101,
+        "percent_kernel_time": 0.8340532796510527,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_pair_rms_norm_kernel",
+        "ms": 9.245905999999978,
+        "percent_kernel_time": 0.7318234116248094,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "nvjet_sm90_tss_192x16_64x8_4x1_v_bz_TNT",
+        "ms": 8.005675999999983,
+        "percent_kernel_time": 0.6336578722174829,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)",
+        "ms": 6.865763999999906,
+        "percent_kernel_time": 0.543432610486278,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "nvjet_sm90_tss_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 6.570719999999961,
+        "percent_kernel_time": 0.520079560319059,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 6.363875000000004,
+        "percent_kernel_time": 0.5037075559338205,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 5.994889999999994,
+        "percent_kernel_time": 0.4745019960310498,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_gumbel_sample_kernel",
+        "ms": 3.8793490000000013,
+        "percent_kernel_time": 0.3070546488427743,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 3.5736170000000023,
+        "percent_kernel_time": 0.282855631971645,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 3.2995300000000025,
+        "percent_kernel_time": 0.26116135091124815,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_ranks_kernel",
+        "ms": 2.5376160000000008,
+        "percent_kernel_time": 0.20085503773385835,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockDigitCounts<float, unsigned int, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int*, unsigned int, unsigned int, int, int, unsigned int, unsigned int, unsigned int*, short*)",
+        "ms": 2.510345999999998,
+        "percent_kernel_time": 0.19869658788210662,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_rel_decode_combine_kernel",
+        "ms": 2.482702999999997,
+        "percent_kernel_time": 0.19650861467888073,
+        "category": "attention_core"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 1.5964090000000002,
+        "percent_kernel_time": 0.12635749062650575,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void at::native::mbtopk::gatherTopK<float, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int, bool, unsigned int, unsigned int, at::cuda::detail::TensorInfo<float, unsigned int>, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, unsigned int, unsigned int, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.5833940000000002,
+        "percent_kernel_time": 0.12532733936795987,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void flash::prepare_varlen_num_blocks_kernel<1, false>(int, int, int, int const*, int const*, int const*, int const*, int const*, int const*, int, int, int, int, int, cutlass::FastDivmod, cutlass::FastDivmod, int*, int*, int*, int*, int*, bool, bool, bool, int)",
+        "ms": 1.212538000000003,
+        "percent_kernel_time": 0.09597368780136066,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseWithinKCounts<unsigned int, float>(unsigned int*, short*, unsigned int*, unsigned int*, unsigned int, int, bool, unsigned int*, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.1686889999999999,
+        "percent_kernel_time": 0.0925029922549925,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 1.1511160000000003,
+        "percent_kernel_time": 0.09111207039049567,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::indexSelectSmallIndex<c10::BFloat16, long, unsigned int, 2, 2, -2>(at::cuda::detail::TensorInfo<c10::BFloat16, unsigned int>, at::cuda::detail::TensorInfo<c10::BFloat16 const, unsigned int>, at::cuda::detail::TensorInfo<long const, unsigned int>, int, int, unsigned int, long)",
+        "ms": 1.099174,
+        "percent_kernel_time": 0.08700080518332008,
+        "category": "unclassified"
+      },
+      {
+        "name": "at::native::mbtopk::computeDigitCumSum(short*, unsigned int*, unsigned int)",
+        "ms": 1.050236999999998,
+        "percent_kernel_time": 0.0831273889605416,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.9550590000000003,
+        "percent_kernel_time": 0.07559394781679381,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.9314439999999993,
+        "percent_kernel_time": 0.07372479514905948,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 0.9292339999999992,
+        "percent_kernel_time": 0.07354987127035134,
+        "category": "unclassified"
+      },
+      {
+        "name": "memcpy32_post",
+        "ms": 0.8569610000000005,
+        "percent_kernel_time": 0.06782938553013736,
+        "category": "unclassified"
+      },
+      {
+        "name": "_seq_metadata_kernel",
+        "ms": 0.8143660000000044,
+        "percent_kernel_time": 0.06445794543349825,
+        "category": "unclassified"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 0.8036819999999996,
+        "percent_kernel_time": 0.06361229533389709,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyKernel<at_cuda_detail::cub::detail::scan_by_key::policy_hub<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int, unsigned int, cuda::std::__4::plus<void> >::Policy1000, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long, unsigned int, unsigned int>(thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, int, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long)",
+        "ms": 0.685392,
+        "percent_kernel_time": 0.054249514513813206,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<int>, std::array<char*, 1ul>, 4, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "ms": 0.5765479999999991,
+        "percent_kernel_time": 0.045634394760822886,
+        "category": "unclassified"
+      },
+      {
+        "name": "_apply_write_kernel",
+        "ms": 0.549438,
+        "percent_kernel_time": 0.04348860908128559,
+        "category": "unclassified"
+      },
+      {
+        "name": "_zero_kv_blocks_kernel",
+        "ms": 0.54762,
+        "percent_kernel_time": 0.043344712424502156,
+        "category": "unclassified"
+      },
+      {
+        "name": "_gather_block_tables_kernel",
+        "ms": 0.5125100000000001,
+        "percent_kernel_time": 0.040565718134256606,
+        "category": "unclassified"
+      },
+      {
+        "name": "_combine_sampled_and_draft_tokens_kernel",
+        "ms": 0.498523,
+        "percent_kernel_time": 0.03945863202950967,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_get_num_sampled_and_rejected_kernel",
+        "ms": 0.45138499999999987,
+        "percent_kernel_time": 0.03572760859306435,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_post_update_kernel",
+        "ms": 0.372462,
+        "percent_kernel_time": 0.029480768195199084,
+        "category": "unclassified"
+      },
+      {
+        "name": "_rms_norm_kernel",
+        "ms": 0.34820499999999993,
+        "percent_kernel_time": 0.02756080053645552,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "_compute_slot_mappings_kernel",
+        "ms": 0.32579700000000006,
+        "percent_kernel_time": 0.025787183217861897,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseKthCounts<unsigned int>(unsigned int*, short*, unsigned int, unsigned int, unsigned int*)",
+        "ms": 0.2302390000000001,
+        "percent_kernel_time": 0.018223664665105287,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.211602,
+        "percent_kernel_time": 0.016748526055384218,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+        "ms": 0.19938999999999968,
+        "percent_kernel_time": 0.015781933111138145,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyInitKernel<at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned long long>(at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, cuda::std::__4::iterator_traits<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default> >::value_type*, unsigned long long, int)",
+        "ms": 0.19732599999999992,
+        "percent_kernel_time": 0.015618565289575451,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.19631399999999996,
+        "percent_kernel_time": 0.015538464400320872,
+        "category": "unclassified"
+      },
+      {
+        "name": "_gumbel_combine_kernel",
+        "ms": 0.17262899999999995,
+        "percent_kernel_time": 0.013663771157242946,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)",
+        "ms": 0.17067499999999997,
+        "percent_kernel_time": 0.01350910995407747,
+        "category": "unclassified"
+      },
+      {
+        "name": "_prepare_pos_seq_lens_kernel",
+        "ms": 0.14705900000000002,
+        "percent_kernel_time": 0.011639878135266908,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "ms": 0.14334599999999992,
+        "percent_kernel_time": 0.011345990188821962,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 2, 128, 1, 16>(at::native::(anonymous namespace)::OpaqueType<8u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "ms": 0.1410369999999999,
+        "percent_kernel_time": 0.01116323035355631,
+        "category": "unclassified"
+      },
+      {
+        "name": "_log_scaling_tau_kernel",
+        "ms": 0.12011199999999983,
+        "percent_kernel_time": 0.009506994081172703,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<8, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)",
+        "ms": 0.10734299999999987,
+        "percent_kernel_time": 0.008496313987406103,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::fill<unsigned int, unsigned int>(unsigned int*, unsigned int, unsigned int)",
+        "ms": 0.09646099999999994,
+        "percent_kernel_time": 0.007634991974690297,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)",
+        "ms": 0.09572399999999989,
+        "percent_kernel_time": 0.0075766576314288,
+        "category": "unclassified"
+      }
+    ],
+    "iterations": {
+      "execute_context_0(0)_generation_16(16)": 100
+    },
+    "by_step_type": {
+      "decode_only": {
+        "expert_gemm": {
+          "ms": 589.9514719999992,
+          "percent_kernel_time": 49.48579364214848
+        },
+        "other_gemm_and_reduction": {
+          "ms": 236.82399799999334,
+          "percent_kernel_time": 19.86506357006983
+        },
+        "attention_core": {
+          "ms": 175.77012900000045,
+          "percent_kernel_time": 14.743796303550631
+        },
+        "short_convolution": {
+          "ms": 58.45360300000044,
+          "percent_kernel_time": 4.90315402704529
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 56.44797700000134,
+          "percent_kernel_time": 4.734919860219984
+        },
+        "normalization_and_residual": {
+          "ms": 44.02094300000079,
+          "percent_kernel_time": 3.6925262578729914
+        },
+        "attention_prologue_cache_write": {
+          "ms": 24.20083900000004,
+          "percent_kernel_time": 2.0299936207649
+        },
+        "unclassified": {
+          "ms": 5.99581900000006,
+          "percent_kernel_time": 0.5029360478478075
+        },
+        "sampling_and_logprobs": {
+          "ms": 0.498523,
+          "percent_kernel_time": 0.041816670480084535
+        }
+      },
+      "unassigned": {
+        "other_gemm_and_reduction": {
+          "ms": 33.231059,
+          "percent_kernel_time": 46.64440682536261
+        },
+        "sampling_and_logprobs": {
+          "ms": 30.14357899999988,
+          "percent_kernel_time": 42.31069981996215
+        },
+        "unclassified": {
+          "ms": 7.696128000000022,
+          "percent_kernel_time": 10.802584576436923
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 0.17262899999999995,
+          "percent_kernel_time": 0.2423087782383198
+        }
+      }
+    },
+    "by_iteration_name": {
+      "execute_context_0(0)_generation_16(16)": {
+        "iterations": 100,
+        "categories": {
+          "expert_gemm": {
+            "ms": 589.9514719999992,
+            "ms_per_iteration": 5.899514719999992,
+            "percent_kernel_time": 49.48579364214848
+          },
+          "other_gemm_and_reduction": {
+            "ms": 236.82399799999334,
+            "ms_per_iteration": 2.368239979999933,
+            "percent_kernel_time": 19.86506357006983
+          },
+          "attention_core": {
+            "ms": 175.77012900000045,
+            "ms_per_iteration": 1.7577012900000044,
+            "percent_kernel_time": 14.743796303550631
+          },
+          "short_convolution": {
+            "ms": 58.45360300000044,
+            "ms_per_iteration": 0.5845360300000044,
+            "percent_kernel_time": 4.90315402704529
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 56.44797700000134,
+            "ms_per_iteration": 0.5644797700000134,
+            "percent_kernel_time": 4.734919860219984
+          },
+          "normalization_and_residual": {
+            "ms": 44.02094300000079,
+            "ms_per_iteration": 0.4402094300000079,
+            "percent_kernel_time": 3.6925262578729914
+          },
+          "attention_prologue_cache_write": {
+            "ms": 24.20083900000004,
+            "ms_per_iteration": 0.2420083900000004,
+            "percent_kernel_time": 2.0299936207649
+          },
+          "unclassified": {
+            "ms": 5.99581900000006,
+            "ms_per_iteration": 0.059958190000000605,
+            "percent_kernel_time": 0.5029360478478075
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.498523,
+            "ms_per_iteration": 0.00498523,
+            "percent_kernel_time": 0.041816670480084535
+          }
+        }
+      }
+    },
+    "caveat": "Profiled sample, not unprofiled throughput. Shares use summed kernel durations; GPU activity uses interval union. Memory reads and arithmetic overlap inside attention. Unclassified kernels are retained.",
+    "run_id": "4ec0a1b7a68e4f95bba7774ab138ceae",
+    "config": {
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "input_lengths": [
+        512,
+        2048,
+        8192,
+        32768,
+        65536,
+        131072
+      ],
+      "output_lengths": [
+        512
+      ],
+      "concurrencies": [
+        16
+      ],
+      "requests": 128,
+      "repeats": 1,
+      "seed": 42,
+      "max_model_len": 131584,
+      "max_num_seqs": 64,
+      "max_num_batched_tokens": 8192,
+      "gpu_memory_utilization": 0.9,
+      "request_timeout_s": 600,
+      "run_timeout_s": 2699,
+      "warmup_requests": 4,
+      "prefix_caching": false,
+      "speculative_tokens": 0,
+      "temperature": 0.0,
+      "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "screening": false,
+      "reasoning_effort": "high",
+      "omp_num_threads": 1,
+      "engine": "vllm",
+      "request_api": "completions",
+      "measure_input_lengths": [
+        2048
+      ],
+      "quality_probe": false,
+      "kv_cache_dtype": "fp8_e4m3",
+      "steady_state": true,
+      "steady_windows": 1,
+      "steady_warmup_s": 180,
+      "steady_max_warmup_s": 600,
+      "steady_window_s": 60,
+      "steady_warmup_completions_per_client": 2,
+      "enforce_eager": false,
+      "experimental_vllm_fp8": true,
+      "profile_gpu": true
+    }
+  },
+  {
+    "trace": "results/c4ba12e2194543c28491aedaaf984bca/raw/traces/dp0_pp0_tp0_dcp0_ep0_rank0.1796152913112112382.pt.trace.json.gz",
+    "kernel_count": 111340,
+    "summed_kernel_ms": 1240.9348079999995,
+    "gpu_trace_span_ms": 1254.1909921875,
+    "gpu_active_union_ms": 1213.049248046875,
+    "gpu_active_fraction": 0.9671965877630267,
+    "categories": {
+      "expert_gemm": {
+        "ms": 552.0675690000006,
+        "percent_kernel_time": 44.48803961666299
+      },
+      "other_gemm_and_reduction": {
+        "ms": 268.8917409999972,
+        "percent_kernel_time": 21.668482442954996
+      },
+      "attention_core": {
+        "ms": 193.17479400000013,
+        "percent_kernel_time": 15.566876902368284
+      },
+      "short_convolution": {
+        "ms": 58.39992799999986,
+        "percent_kernel_time": 4.706123772458471
+      },
+      "expert_routing_dispatch_activation": {
+        "ms": 57.51022200000102,
+        "percent_kernel_time": 4.634427338909897
+      },
+      "normalization_and_residual": {
+        "ms": 44.05572600000088,
+        "percent_kernel_time": 3.5502047098674745
+      },
+      "sampling_and_logprobs": {
+        "ms": 29.486553999999856,
+        "percent_kernel_time": 2.3761565724409808
+      },
+      "attention_prologue_cache_write": {
+        "ms": 24.24949699999985,
+        "percent_kernel_time": 1.9541314212212717
+      },
+      "unclassified": {
+        "ms": 13.098776999999837,
+        "percent_kernel_time": 1.0555572231156112
+      }
+    },
+    "kernels": [
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 306.6624459999997,
+        "percent_kernel_time": 24.712212440413698,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_rel_attention_kernel",
+        "ms": 190.61726399999978,
+        "percent_kernel_time": 15.360779854923683,
+        "category": "attention_core"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 178.79650999999927,
+        "percent_kernel_time": 14.408211361897697,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 43.47515800000002,
+        "percent_kernel_time": 3.5034199798189594,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 38.245919999999984,
+        "percent_kernel_time": 3.0820249181051254,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_splitK_TNT",
+        "ms": 37.45747900000029,
+        "percent_kernel_time": 3.0184888648880825,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_4x2_h_bz_TNT",
+        "ms": 34.05672199999997,
+        "percent_kernel_time": 2.744440866711508,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x16_64x11_4x1_v_bz_TNT",
+        "ms": 33.505239999999894,
+        "percent_kernel_time": 2.7000000148275243,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tss_512x16_64x3_2x1_v_bz_TNT",
+        "ms": 33.16165100000001,
+        "percent_kernel_time": 2.672312097800389,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_1x2_h_bz_TNT",
+        "ms": 28.052832999999843,
+        "percent_kernel_time": 2.2606210108017097,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_attn_prologue_kernel",
+        "ms": 24.24949699999985,
+        "percent_kernel_time": 1.9541314212212717,
+        "category": "attention_prologue_cache_write"
+      },
+      {
+        "name": "_k_group_kernel",
+        "ms": 24.23427200000031,
+        "percent_kernel_time": 1.952904523571098,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 23.133454999999998,
+        "percent_kernel_time": 1.8641958345325107,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_blend_rms_norm_kernel",
+        "ms": 19.019786000000142,
+        "percent_kernel_time": 1.5326982430812877,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "_topk_log_softmax_kernel",
+        "ms": 18.830441999999994,
+        "percent_kernel_time": 1.517440068455232,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 18.49148799999996,
+        "percent_kernel_time": 1.490125660170858,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 18.25174599999998,
+        "percent_kernel_time": 1.4708061924232838,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_attn_res_row_kernel",
+        "ms": 15.452692000000019,
+        "percent_kernel_time": 1.2452460758115849,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)",
+        "ms": 14.592479000000417,
+        "percent_kernel_time": 1.1759263182825008,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_select_kernel",
+        "ms": 14.032138999999832,
+        "percent_kernel_time": 1.1307716496900646,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, __nv_bfloat16, float, __nv_bfloat16, false, float, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, __nv_bfloat16 const*, float*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, float const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+        "ms": 13.591451000000069,
+        "percent_kernel_time": 1.095259066985578,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_combine_kernel",
+        "ms": 10.948777000000046,
+        "percent_kernel_time": 0.8823007404914417,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_swiglu_kernel",
+        "ms": 10.893887000000015,
+        "percent_kernel_time": 0.8778774621978386,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_1x1_h_bz_splitK_TNT",
+        "ms": 10.848031999999922,
+        "percent_kernel_time": 0.8741822640533043,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_pair_rms_norm_kernel",
+        "ms": 9.222359000000067,
+        "percent_kernel_time": 0.7431783636453583,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "nvjet_sm90_tss_192x16_64x8_4x1_v_bz_TNT",
+        "ms": 8.012133000000086,
+        "percent_kernel_time": 0.6456530148359002,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)",
+        "ms": 6.869760999999974,
+        "percent_kernel_time": 0.5535956406180507,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "nvjet_sm90_tss_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 6.513203000000027,
+        "percent_kernel_time": 0.5248626243708389,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 6.356296999999994,
+        "percent_kernel_time": 0.5122184468533335,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 5.984398000000013,
+        "percent_kernel_time": 0.4822491851642875,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 3.550267,
+        "percent_kernel_time": 0.2860961733938243,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 3.369404999999999,
+        "percent_kernel_time": 0.2715215157378357,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_rel_decode_combine_kernel",
+        "ms": 2.5575299999999865,
+        "percent_kernel_time": 0.20609704744457355,
+        "category": "attention_core"
+      },
+      {
+        "name": "_ranks_kernel",
+        "ms": 2.5294710000000005,
+        "percent_kernel_time": 0.20383592946971324,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockDigitCounts<float, unsigned int, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int*, unsigned int, unsigned int, int, int, unsigned int, unsigned int, unsigned int*, short*)",
+        "ms": 2.525452,
+        "percent_kernel_time": 0.20351206072382177,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_gumbel_sample_kernel",
+        "ms": 2.318338999999999,
+        "percent_kernel_time": 0.186821981707197,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 1.596000999999999,
+        "percent_kernel_time": 0.12861279977892276,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void at::native::mbtopk::gatherTopK<float, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int, bool, unsigned int, unsigned int, at::cuda::detail::TensorInfo<float, unsigned int>, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, unsigned int, unsigned int, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.5910749999999994,
+        "percent_kernel_time": 0.1282158409726871,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void flash::prepare_varlen_num_blocks_kernel<1, false>(int, int, int, int const*, int const*, int const*, int const*, int const*, int const*, int, int, int, int, int, cutlass::FastDivmod, cutlass::FastDivmod, int*, int*, int*, int*, int*, bool, bool, bool, int)",
+        "ms": 1.212805000000002,
+        "percent_kernel_time": 0.09773317600419847,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 1.1481660000000007,
+        "percent_kernel_time": 0.0925242802924101,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseWithinKCounts<unsigned int, float>(unsigned int*, short*, unsigned int*, unsigned int*, unsigned int, int, bool, unsigned int*, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.1192039999999999,
+        "percent_kernel_time": 0.09019039459484647,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::indexSelectSmallIndex<c10::BFloat16, long, unsigned int, 2, 2, -2>(at::cuda::detail::TensorInfo<c10::BFloat16, unsigned int>, at::cuda::detail::TensorInfo<c10::BFloat16 const, unsigned int>, at::cuda::detail::TensorInfo<long const, unsigned int>, int, int, unsigned int, long)",
+        "ms": 1.0971130000000002,
+        "percent_kernel_time": 0.08841020438198562,
+        "category": "unclassified"
+      },
+      {
+        "name": "at::native::mbtopk::computeDigitCumSum(short*, unsigned int*, unsigned int)",
+        "ms": 1.0563499999999983,
+        "percent_kernel_time": 0.0851253420558414,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.9572469999999992,
+        "percent_kernel_time": 0.07713918521979275,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 0.9321600000000011,
+        "percent_kernel_time": 0.07511756411300549,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.9308490000000003,
+        "percent_kernel_time": 0.07501191795080991,
+        "category": "unclassified"
+      },
+      {
+        "name": "memcpy32_post",
+        "ms": 0.8595450000000028,
+        "percent_kernel_time": 0.06926592714288687,
+        "category": "unclassified"
+      },
+      {
+        "name": "_seq_metadata_kernel",
+        "ms": 0.8088590000000044,
+        "percent_kernel_time": 0.06518142571112445,
+        "category": "unclassified"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 0.8003259999999999,
+        "percent_kernel_time": 0.06449379893613237,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyKernel<at_cuda_detail::cub::detail::scan_by_key::policy_hub<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int, unsigned int, cuda::std::__4::plus<void> >::Policy1000, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long, unsigned int, unsigned int>(thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, int, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long)",
+        "ms": 0.7039999999999998,
+        "percent_kernel_time": 0.05673142500810568,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_gather_block_tables_kernel",
+        "ms": 0.628598,
+        "percent_kernel_time": 0.05065519928585968,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<int>, std::array<char*, 1ul>, 4, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "ms": 0.5889729999999997,
+        "percent_kernel_time": 0.04746204201889065,
+        "category": "unclassified"
+      },
+      {
+        "name": "_combine_sampled_and_draft_tokens_kernel",
+        "ms": 0.43727800000000006,
+        "percent_kernel_time": 0.03523778986462279,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_post_update_kernel",
+        "ms": 0.39449599999999996,
+        "percent_kernel_time": 0.03179022761363304,
+        "category": "unclassified"
+      },
+      {
+        "name": "_get_num_sampled_and_rejected_kernel",
+        "ms": 0.37353599999999987,
+        "percent_kernel_time": 0.030101178369073524,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_rms_norm_kernel",
+        "ms": 0.3608889999999999,
+        "percent_kernel_time": 0.02908202732919069,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "_apply_write_kernel",
+        "ms": 0.34426,
+        "percent_kernel_time": 0.027741989166605772,
+        "category": "unclassified"
+      },
+      {
+        "name": "_compute_slot_mappings_kernel",
+        "ms": 0.326844,
+        "percent_kernel_time": 0.026338531072939344,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseKthCounts<unsigned int>(unsigned int*, short*, unsigned int, unsigned int, unsigned int*)",
+        "ms": 0.23423600000000006,
+        "percent_kernel_time": 0.018875769983236715,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.21804699999999996,
+        "percent_kernel_time": 0.017571188961281844,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+        "ms": 0.20311199999999993,
+        "percent_kernel_time": 0.016367660790122668,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyInitKernel<at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned long long>(at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, cuda::std::__4::iterator_traits<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default> >::value_type*, unsigned long long, int)",
+        "ms": 0.1987219999999997,
+        "percent_kernel_time": 0.016013895227927216,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.19116299999999994,
+        "percent_kernel_time": 0.015404757668784809,
+        "category": "unclassified"
+      },
+      {
+        "name": "_gumbel_combine_kernel",
+        "ms": 0.17317900000000003,
+        "percent_kernel_time": 0.013955527629941386,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)",
+        "ms": 0.17308699999999994,
+        "percent_kernel_time": 0.013948113864173274,
+        "category": "unclassified"
+      },
+      {
+        "name": "_prepare_pos_seq_lens_kernel",
+        "ms": 0.14838899999999997,
+        "percent_kernel_time": 0.01195784009307925,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 2, 128, 1, 16>(at::native::(anonymous namespace)::OpaqueType<8u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "ms": 0.14345499999999994,
+        "percent_kernel_time": 0.011560236611559374,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "ms": 0.1413429999999999,
+        "percent_kernel_time": 0.011390042336535051,
+        "category": "unclassified"
+      },
+      {
+        "name": "_log_scaling_tau_kernel",
+        "ms": 0.1260800000000001,
+        "percent_kernel_time": 0.01016008247872439,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<8, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)",
+        "ms": 0.10994799999999988,
+        "percent_kernel_time": 0.008860094768169315,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::fill<unsigned int, unsigned int>(unsigned int*, unsigned int, unsigned int)",
+        "ms": 0.09791999999999992,
+        "percent_kernel_time": 0.007890825478400148,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)",
+        "ms": 0.0975719999999999,
+        "percent_kernel_time": 0.007862782103538185,
+        "category": "unclassified"
+      }
+    ],
+    "iterations": {
+      "execute_context_0(0)_generation_16(16)": 100
+    },
+    "by_step_type": {
+      "decode_only": {
+        "expert_gemm": {
+          "ms": 552.0675690000006,
+          "percent_kernel_time": 47.151776848702895
+        },
+        "other_gemm_and_reduction": {
+          "ms": 235.73008999999948,
+          "percent_kernel_time": 20.133572816708263
+        },
+        "attention_core": {
+          "ms": 193.17479400000013,
+          "percent_kernel_time": 16.49894920649133
+        },
+        "short_convolution": {
+          "ms": 58.39992799999986,
+          "percent_kernel_time": 4.98790461106819
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 57.33704300000091,
+          "percent_kernel_time": 4.897124208179166
+        },
+        "normalization_and_residual": {
+          "ms": 44.05572600000088,
+          "percent_kernel_time": 3.7627744825192537
+        },
+        "attention_prologue_cache_write": {
+          "ms": 24.24949699999985,
+          "percent_kernel_time": 2.071135736715014
+        },
+        "unclassified": {
+          "ms": 5.378966000000052,
+          "percent_kernel_time": 0.4594144245208545
+        },
+        "sampling_and_logprobs": {
+          "ms": 0.43727800000000006,
+          "percent_kernel_time": 0.03734766509504398
+        }
+      },
+      "unassigned": {
+        "other_gemm_and_reduction": {
+          "ms": 33.16165100000001,
+          "percent_kernel_time": 47.303563651086826
+        },
+        "sampling_and_logprobs": {
+          "ms": 29.04927599999986,
+          "percent_kernel_time": 41.437450634890936
+        },
+        "unclassified": {
+          "ms": 7.719811000000001,
+          "percent_kernel_time": 11.011953868426518
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 0.17317900000000003,
+          "percent_kernel_time": 0.24703184559573232
+        }
+      }
+    },
+    "by_iteration_name": {
+      "execute_context_0(0)_generation_16(16)": {
+        "iterations": 100,
+        "categories": {
+          "expert_gemm": {
+            "ms": 552.0675690000006,
+            "ms_per_iteration": 5.520675690000006,
+            "percent_kernel_time": 47.151776848702895
+          },
+          "other_gemm_and_reduction": {
+            "ms": 235.73008999999948,
+            "ms_per_iteration": 2.357300899999995,
+            "percent_kernel_time": 20.133572816708263
+          },
+          "attention_core": {
+            "ms": 193.17479400000013,
+            "ms_per_iteration": 1.9317479400000013,
+            "percent_kernel_time": 16.49894920649133
+          },
+          "short_convolution": {
+            "ms": 58.39992799999986,
+            "ms_per_iteration": 0.5839992799999986,
+            "percent_kernel_time": 4.98790461106819
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 57.33704300000091,
+            "ms_per_iteration": 0.5733704300000091,
+            "percent_kernel_time": 4.897124208179166
+          },
+          "normalization_and_residual": {
+            "ms": 44.05572600000088,
+            "ms_per_iteration": 0.44055726000000883,
+            "percent_kernel_time": 3.7627744825192537
+          },
+          "attention_prologue_cache_write": {
+            "ms": 24.24949699999985,
+            "ms_per_iteration": 0.24249496999999848,
+            "percent_kernel_time": 2.071135736715014
+          },
+          "unclassified": {
+            "ms": 5.378966000000052,
+            "ms_per_iteration": 0.053789660000000517,
+            "percent_kernel_time": 0.4594144245208545
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.43727800000000006,
+            "ms_per_iteration": 0.004372780000000001,
+            "percent_kernel_time": 0.03734766509504398
+          }
+        }
+      }
+    },
+    "caveat": "Profiled sample, not unprofiled throughput. Shares use summed kernel durations; GPU activity uses interval union. Memory reads and arithmetic overlap inside attention. Unclassified kernels are retained.",
+    "run_id": "c4ba12e2194543c28491aedaaf984bca",
+    "config": {
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "input_lengths": [
+        512,
+        2048,
+        8192,
+        32768,
+        65536,
+        131072
+      ],
+      "output_lengths": [
+        512
+      ],
+      "concurrencies": [
+        16
+      ],
+      "requests": 128,
+      "repeats": 1,
+      "seed": 42,
+      "max_model_len": 131584,
+      "max_num_seqs": 64,
+      "max_num_batched_tokens": 8192,
+      "gpu_memory_utilization": 0.9,
+      "request_timeout_s": 600,
+      "run_timeout_s": 2699,
+      "warmup_requests": 4,
+      "prefix_caching": false,
+      "speculative_tokens": 0,
+      "temperature": 0.0,
+      "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "screening": false,
+      "reasoning_effort": "high",
+      "omp_num_threads": 1,
+      "engine": "vllm",
+      "request_api": "completions",
+      "measure_input_lengths": [
+        2048
+      ],
+      "quality_probe": false,
+      "kv_cache_dtype": "bfloat16",
+      "steady_state": true,
+      "steady_windows": 1,
+      "steady_warmup_s": 180,
+      "steady_max_warmup_s": 600,
+      "steady_window_s": 60,
+      "steady_warmup_completions_per_client": 2,
+      "enforce_eager": false,
+      "profile_gpu": true
+    }
+  },
+  {
+    "trace": "results/682899823e0f411883453e2c1b05deaa/raw/traces/dp0_pp0_tp0_dcp0_ep0_rank0.1796153026274300022.pt.trace.json.gz",
+    "kernel_count": 111350,
+    "summed_kernel_ms": 1525.1642700000007,
+    "gpu_trace_span_ms": 1522.9314443359376,
+    "gpu_active_union_ms": 1497.6139111328125,
+    "gpu_active_fraction": 0.9833757893060219,
+    "categories": {
+      "expert_gemm": {
+        "ms": 540.2625720000011,
+        "percent_kernel_time": 35.423238180107695
+      },
+      "attention_core": {
+        "ms": 485.3323219999991,
+        "percent_kernel_time": 31.82164253034848
+      },
+      "other_gemm_and_reduction": {
+        "ms": 269.5451039999957,
+        "percent_kernel_time": 17.673185066156552
+      },
+      "short_convolution": {
+        "ms": 58.77284699999971,
+        "percent_kernel_time": 3.85354208435526
+      },
+      "expert_routing_dispatch_activation": {
+        "ms": 57.072978999997225,
+        "percent_kernel_time": 3.7420873359429803
+      },
+      "normalization_and_residual": {
+        "ms": 43.98617400000109,
+        "percent_kernel_time": 2.884028616799492
+      },
+      "sampling_and_logprobs": {
+        "ms": 32.62539799999984,
+        "percent_kernel_time": 2.139139936709888
+      },
+      "attention_prologue_cache_write": {
+        "ms": 24.09653699999984,
+        "percent_kernel_time": 1.579930599869077
+      },
+      "unclassified": {
+        "ms": 13.47033699999978,
+        "percent_kernel_time": 0.8832056497100981
+      }
+    },
+    "kernels": [
+      {
+        "name": "_rel_attention_kernel",
+        "ms": 482.83995699999986,
+        "percent_kernel_time": 31.658226362724825,
+        "category": "attention_core"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 301.9865860000007,
+        "percent_kernel_time": 19.800266236239626,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 176.02697499999965,
+        "percent_kernel_time": 11.541509230346682,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 40.622631999999996,
+        "percent_kernel_time": 2.663492241396396,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_splitK_TNT",
+        "ms": 38.31466900000025,
+        "percent_kernel_time": 2.5121667058198414,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 37.738449000000045,
+        "percent_kernel_time": 2.4743858574657027,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_4x2_h_bz_TNT",
+        "ms": 33.901456000000046,
+        "percent_kernel_time": 2.222806858699885,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x16_64x11_4x1_v_bz_TNT",
+        "ms": 33.52577299999991,
+        "percent_kernel_time": 2.1981745612228307,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tss_512x16_64x3_2x1_v_bz_TNT",
+        "ms": 33.187878000000005,
+        "percent_kernel_time": 2.1760198984991947,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_1x2_h_bz_TNT",
+        "ms": 28.06968499999987,
+        "percent_kernel_time": 1.8404368337320052,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_k_group_kernel",
+        "ms": 24.398758000000182,
+        "percent_kernel_time": 1.5997462358595755,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_attn_prologue_kernel",
+        "ms": 24.09653699999984,
+        "percent_kernel_time": 1.579930599869077,
+        "category": "attention_prologue_cache_write"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 21.62637900000001,
+        "percent_kernel_time": 1.417970472124947,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_blend_rms_norm_kernel",
+        "ms": 19.00975500000013,
+        "percent_kernel_time": 1.2464070509598366,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "_topk_log_softmax_kernel",
+        "ms": 18.756029,
+        "percent_kernel_time": 1.229771072462902,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 18.67146800000003,
+        "percent_kernel_time": 1.2242266860867401,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 18.39211699999998,
+        "percent_kernel_time": 1.2059105607030758,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_attn_res_row_kernel",
+        "ms": 15.37970899999999,
+        "percent_kernel_time": 1.0083968856679275,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)",
+        "ms": 14.758780000000122,
+        "percent_kernel_time": 0.9676846153758976,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_select_kernel",
+        "ms": 13.972024999999924,
+        "percent_kernel_time": 0.9160996802003444,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, __nv_bfloat16, float, __nv_bfloat16, false, float, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, __nv_bfloat16 const*, float*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, float const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+        "ms": 13.771239999999908,
+        "percent_kernel_time": 0.902934868779735,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_1x1_h_bz_splitK_TNT",
+        "ms": 10.865806999999883,
+        "percent_kernel_time": 0.7124351923088179,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_swiglu_kernel",
+        "ms": 10.84202600000001,
+        "percent_kernel_time": 0.7108759504312282,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_combine_kernel",
+        "ms": 10.608880000000013,
+        "percent_kernel_time": 0.6955893347803125,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_pair_rms_norm_kernel",
+        "ms": 9.23532400000008,
+        "percent_kernel_time": 0.6055297899156841,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "nvjet_sm90_tss_192x16_64x8_4x1_v_bz_TNT",
+        "ms": 7.9772710000000995,
+        "percent_kernel_time": 0.5230433964991913,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)",
+        "ms": 6.717957000000122,
+        "percent_kernel_time": 0.44047432346419435,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "nvjet_sm90_tss_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 6.587294000000028,
+        "percent_kernel_time": 0.43190718072618006,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 6.416362999999993,
+        "percent_kernel_time": 0.4206997977994849,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 6.0336530000000135,
+        "percent_kernel_time": 0.39560676306690634,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_gumbel_sample_kernel",
+        "ms": 5.395004000000001,
+        "percent_kernel_time": 0.3537326507130933,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 3.5692159999999986,
+        "percent_kernel_time": 0.234021742457945,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 3.296641999999998,
+        "percent_kernel_time": 0.21614996265287517,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockDigitCounts<float, unsigned int, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int*, unsigned int, unsigned int, int, int, unsigned int, unsigned int, unsigned int*, short*)",
+        "ms": 2.52382,
+        "percent_kernel_time": 0.16547856841676464,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_ranks_kernel",
+        "ms": 2.5224890000000015,
+        "percent_kernel_time": 0.16539129912871617,
+        "category": "unclassified"
+      },
+      {
+        "name": "_rel_decode_combine_kernel",
+        "ms": 2.4923649999999893,
+        "percent_kernel_time": 0.1634161676237005,
+        "category": "attention_core"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 1.5902159999999992,
+        "percent_kernel_time": 0.10426522777116976,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void at::native::mbtopk::gatherTopK<float, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int, bool, unsigned int, unsigned int, at::cuda::detail::TensorInfo<float, unsigned int>, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, unsigned int, unsigned int, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.5842410000000005,
+        "percent_kernel_time": 0.10387346669221405,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void flash::prepare_varlen_num_blocks_kernel<1, false>(int, int, int, int const*, int const*, int const*, int const*, int const*, int const*, int, int, int, int, int, cutlass::FastDivmod, cutlass::FastDivmod, int*, int*, int*, int*, int*, bool, bool, bool, int)",
+        "ms": 1.2068240000000008,
+        "percent_kernel_time": 0.07912747654388731,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseWithinKCounts<unsigned int, float>(unsigned int*, short*, unsigned int*, unsigned int*, unsigned int, int, bool, unsigned int*, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.1637950000000006,
+        "percent_kernel_time": 0.07630620667503574,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 1.1623129999999997,
+        "percent_kernel_time": 0.07620903681411308,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::indexSelectSmallIndex<c10::BFloat16, long, unsigned int, 2, 2, -2>(at::cuda::detail::TensorInfo<c10::BFloat16, unsigned int>, at::cuda::detail::TensorInfo<c10::BFloat16 const, unsigned int>, at::cuda::detail::TensorInfo<long const, unsigned int>, int, int, unsigned int, long)",
+        "ms": 1.106727,
+        "percent_kernel_time": 0.07256444579573056,
+        "category": "unclassified"
+      },
+      {
+        "name": "at::native::mbtopk::computeDigitCumSum(short*, unsigned int*, unsigned int)",
+        "ms": 1.0526179999999963,
+        "percent_kernel_time": 0.06901669680473145,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.954827999999999,
+        "percent_kernel_time": 0.0626049284514119,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.9308840000000005,
+        "percent_kernel_time": 0.06103499920044679,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 0.9306940000000005,
+        "percent_kernel_time": 0.061022541525969524,
+        "category": "unclassified"
+      },
+      {
+        "name": "memcpy32_post",
+        "ms": 0.8736510000000028,
+        "percent_kernel_time": 0.05728241981435891,
+        "category": "unclassified"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 0.8031719999999998,
+        "percent_kernel_time": 0.0526613438170827,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_seq_metadata_kernel",
+        "ms": 0.8014300000000047,
+        "percent_kernel_time": 0.05254712661213892,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyKernel<at_cuda_detail::cub::detail::scan_by_key::policy_hub<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int, unsigned int, cuda::std::__4::plus<void> >::Policy1000, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long, unsigned int, unsigned int>(thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, int, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long)",
+        "ms": 0.7038090000000001,
+        "percent_kernel_time": 0.046146439032432866,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_gather_block_tables_kernel",
+        "ms": 0.61783,
+        "percent_kernel_time": 0.04050907906464395,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<int>, std::array<char*, 1ul>, 4, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "ms": 0.5810549999999988,
+        "percent_kernel_time": 0.03809786338621731,
+        "category": "unclassified"
+      },
+      {
+        "name": "_combine_sampled_and_draft_tokens_kernel",
+        "ms": 0.49340900000000015,
+        "percent_kernel_time": 0.03235120371656752,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_zero_kv_blocks_kernel",
+        "ms": 0.48617900000000003,
+        "percent_kernel_time": 0.03187715641935408,
+        "category": "unclassified"
+      },
+      {
+        "name": "_get_num_sampled_and_rejected_kernel",
+        "ms": 0.4250550000000002,
+        "percent_kernel_time": 0.027869456973313434,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_rms_norm_kernel",
+        "ms": 0.36138600000000004,
+        "percent_kernel_time": 0.023694890255985337,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "_post_update_kernel",
+        "ms": 0.3541150000000001,
+        "percent_kernel_time": 0.02321815472375313,
+        "category": "unclassified"
+      },
+      {
+        "name": "_compute_slot_mappings_kernel",
+        "ms": 0.328704,
+        "percent_kernel_time": 0.021552039112481953,
+        "category": "unclassified"
+      },
+      {
+        "name": "_apply_write_kernel",
+        "ms": 0.2756799999999999,
+        "percent_kernel_time": 0.018075429999419003,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseKthCounts<unsigned int>(unsigned int*, short*, unsigned int, unsigned int, unsigned int*)",
+        "ms": 0.23424200000000003,
+        "percent_kernel_time": 0.015358476762637505,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.21952399999999994,
+        "percent_kernel_time": 0.014393465957604674,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+        "ms": 0.20069999999999977,
+        "percent_kernel_time": 0.013159238250447583,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyInitKernel<at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned long long>(at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, cuda::std::__4::iterator_traits<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default> >::value_type*, unsigned long long, int)",
+        "ms": 0.19644599999999993,
+        "percent_kernel_time": 0.012880317475572636,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.19087899999999997,
+        "percent_kernel_time": 0.012515307613389074,
+        "category": "unclassified"
+      },
+      {
+        "name": "_gumbel_combine_kernel",
+        "ms": 0.1733109999999999,
+        "percent_kernel_time": 0.011363431691197422,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)",
+        "ms": 0.17062799999999995,
+        "percent_kernel_time": 0.011187516214237032,
+        "category": "unclassified"
+      },
+      {
+        "name": "_prepare_pos_seq_lens_kernel",
+        "ms": 0.15072099999999994,
+        "percent_kernel_time": 0.009882279762559601,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "ms": 0.14019399999999987,
+        "percent_kernel_time": 0.009192059029811904,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 2, 128, 1, 16>(at::native::(anonymous namespace)::OpaqueType<8u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "ms": 0.13865299999999992,
+        "percent_kernel_time": 0.009091020733130591,
+        "category": "unclassified"
+      },
+      {
+        "name": "_log_scaling_tau_kernel",
+        "ms": 0.1278100000000001,
+        "percent_kernel_time": 0.008380080920726004,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<8, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)",
+        "ms": 0.10791099999999985,
+        "percent_kernel_time": 0.007075369002710758,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::fill<unsigned int, unsigned int>(unsigned int*, unsigned int, unsigned int)",
+        "ms": 0.09692999999999985,
+        "percent_kernel_time": 0.006355380984633203,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)",
+        "ms": 0.09673799999999984,
+        "percent_kernel_time": 0.006342792176740398,
+        "category": "unclassified"
+      }
+    ],
+    "iterations": {
+      "execute_context_0(0)_generation_16(16)": 100
+    },
+    "by_step_type": {
+      "decode_only": {
+        "expert_gemm": {
+          "ms": 540.2625720000011,
+          "percent_kernel_time": 37.20827294854693
+        },
+        "attention_core": {
+          "ms": 485.3323219999991,
+          "percent_kernel_time": 33.42518701763408
+        },
+        "other_gemm_and_reduction": {
+          "ms": 236.35722599999923,
+          "percent_kernel_time": 16.27809260562537
+        },
+        "short_convolution": {
+          "ms": 58.77284699999971,
+          "percent_kernel_time": 4.047728357423901
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 56.899667999997185,
+          "percent_kernel_time": 3.9187211688349053
+        },
+        "normalization_and_residual": {
+          "ms": 43.98617400000109,
+          "percent_kernel_time": 3.029359524380148
+        },
+        "attention_prologue_cache_write": {
+          "ms": 24.09653699999984,
+          "percent_kernel_time": 1.6595458806107195
+        },
+        "unclassified": {
+          "ms": 5.795076000000031,
+          "percent_kernel_time": 0.3991110632878974
+        },
+        "sampling_and_logprobs": {
+          "ms": 0.49340900000000015,
+          "percent_kernel_time": 0.03398143365605855
+        }
+      },
+      "unassigned": {
+        "other_gemm_and_reduction": {
+          "ms": 33.187878000000005,
+          "percent_kernel_time": 45.358187838338424
+        },
+        "sampling_and_logprobs": {
+          "ms": 32.131988999999855,
+          "percent_kernel_time": 43.915094320926976
+        },
+        "unclassified": {
+          "ms": 7.6752609999999954,
+          "percent_kernel_time": 10.48985205219427
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 0.1733109999999999,
+          "percent_kernel_time": 0.23686578854032989
+        }
+      }
+    },
+    "by_iteration_name": {
+      "execute_context_0(0)_generation_16(16)": {
+        "iterations": 100,
+        "categories": {
+          "expert_gemm": {
+            "ms": 540.2625720000011,
+            "ms_per_iteration": 5.402625720000011,
+            "percent_kernel_time": 37.20827294854693
+          },
+          "attention_core": {
+            "ms": 485.3323219999991,
+            "ms_per_iteration": 4.853323219999991,
+            "percent_kernel_time": 33.42518701763408
+          },
+          "other_gemm_and_reduction": {
+            "ms": 236.35722599999923,
+            "ms_per_iteration": 2.363572259999992,
+            "percent_kernel_time": 16.27809260562537
+          },
+          "short_convolution": {
+            "ms": 58.77284699999971,
+            "ms_per_iteration": 0.5877284699999971,
+            "percent_kernel_time": 4.047728357423901
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 56.899667999997185,
+            "ms_per_iteration": 0.5689966799999718,
+            "percent_kernel_time": 3.9187211688349053
+          },
+          "normalization_and_residual": {
+            "ms": 43.98617400000109,
+            "ms_per_iteration": 0.43986174000001094,
+            "percent_kernel_time": 3.029359524380148
+          },
+          "attention_prologue_cache_write": {
+            "ms": 24.09653699999984,
+            "ms_per_iteration": 0.2409653699999984,
+            "percent_kernel_time": 1.6595458806107195
+          },
+          "unclassified": {
+            "ms": 5.795076000000031,
+            "ms_per_iteration": 0.05795076000000031,
+            "percent_kernel_time": 0.3991110632878974
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.49340900000000015,
+            "ms_per_iteration": 0.004934090000000001,
+            "percent_kernel_time": 0.03398143365605855
+          }
+        }
+      }
+    },
+    "caveat": "Profiled sample, not unprofiled throughput. Shares use summed kernel durations; GPU activity uses interval union. Memory reads and arithmetic overlap inside attention. Unclassified kernels are retained.",
+    "run_id": "682899823e0f411883453e2c1b05deaa",
+    "config": {
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "input_lengths": [
+        512,
+        2048,
+        8192,
+        32768,
+        65536,
+        131072
+      ],
+      "output_lengths": [
+        512
+      ],
+      "concurrencies": [
+        16
+      ],
+      "requests": 128,
+      "repeats": 1,
+      "seed": 42,
+      "max_model_len": 131584,
+      "max_num_seqs": 64,
+      "max_num_batched_tokens": 8192,
+      "gpu_memory_utilization": 0.9,
+      "request_timeout_s": 900,
+      "run_timeout_s": 2699,
+      "warmup_requests": 4,
+      "prefix_caching": false,
+      "speculative_tokens": 0,
+      "temperature": 0.0,
+      "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "screening": false,
+      "reasoning_effort": "high",
+      "omp_num_threads": 1,
+      "engine": "vllm",
+      "request_api": "completions",
+      "measure_input_lengths": [
+        32768
+      ],
+      "quality_probe": false,
+      "kv_cache_dtype": "fp8_e4m3",
+      "steady_state": true,
+      "steady_windows": 1,
+      "steady_warmup_s": 300,
+      "steady_max_warmup_s": 1800,
+      "steady_window_s": 60,
+      "steady_warmup_completions_per_client": 2,
+      "enforce_eager": false,
+      "experimental_vllm_fp8": true,
+      "profile_gpu": true
+    }
+  },
+  {
+    "trace": "results/0027d9da010e4d5a9654fb6b66716908/raw/traces/dp0_pp0_tp0_dcp0_ep0_rank0.1796153066854696872.pt.trace.json.gz",
+    "kernel_count": 118812,
+    "summed_kernel_ms": 23105.885687999966,
+    "gpu_trace_span_ms": 22756.321098632812,
+    "gpu_active_union_ms": 22632.372802734375,
+    "gpu_active_fraction": 0.9945532366430757,
+    "categories": {
+      "attention_core": {
+        "ms": 7745.058636999969,
+        "percent_kernel_time": 33.519851788336176
+      },
+      "expert_gemm": {
+        "ms": 7075.645456000011,
+        "percent_kernel_time": 30.622697400752504
+      },
+      "other_gemm_and_reduction": {
+        "ms": 2691.5882339999825,
+        "percent_kernel_time": 11.64892906657916
+      },
+      "expert_routing_dispatch_activation": {
+        "ms": 1631.7048139999918,
+        "percent_kernel_time": 7.061857900766025
+      },
+      "normalization_and_residual": {
+        "ms": 1564.7771120000025,
+        "percent_kernel_time": 6.772201391148875
+      },
+      "short_convolution": {
+        "ms": 1074.299198000003,
+        "percent_kernel_time": 4.6494612347101665
+      },
+      "attention_relative_bias_and_output_gate": {
+        "ms": 1011.9177679999979,
+        "percent_kernel_time": 4.37948054302691
+      },
+      "attention_prologue_cache_write": {
+        "ms": 254.42261700000032,
+        "percent_kernel_time": 1.1011160551708892
+      },
+      "sampling_and_logprobs": {
+        "ms": 35.779297999999955,
+        "percent_kernel_time": 0.15484928162083791
+      },
+      "unclassified": {
+        "ms": 20.69255399999969,
+        "percent_kernel_time": 0.0895553378884167
+      }
+    },
+    "kernels": [
+      {
+        "name": "_rel_attention_kernel",
+        "ms": 7742.639224999975,
+        "percent_kernel_time": 33.50938081123249,
+        "category": "attention_core"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<88u, 256u, 64u>, Shape<88u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 4077.9119359999954,
+        "percent_kernel_time": 17.64880165627175,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<88u, 256u, 64u>, Shape<88u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 2214.688821999998,
+        "percent_kernel_time": 9.584955330884354,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_swiglu_kernel",
+        "ms": 1100.7567049999957,
+        "percent_kernel_time": 4.76396672200137,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "_qr_rel_kernel",
+        "ms": 791.2113969999988,
+        "percent_kernel_time": 3.4242850833929044,
+        "category": "attention_relative_bias_and_output_gate"
+      },
+      {
+        "name": "_blend_rms_norm_kernel",
+        "ms": 644.5571140000026,
+        "percent_kernel_time": 2.7895797750559854,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "nvjet_sm90_tst_160x256_64x4_1x2_h_bz_coopA_TNN",
+        "ms": 566.8872609999997,
+        "percent_kernel_time": 2.4534322927703758,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_152x256_64x4_1x2_h_bz_coopA_TNN",
+        "ms": 545.3331950000004,
+        "percent_kernel_time": 2.3601484157052637,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_attn_res_kernel",
+        "ms": 510.65094900000054,
+        "percent_kernel_time": 2.210047067207672,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "nvjet_sm90_tst_192x192_64x4_1x2_h_bz_coopB_TNN",
+        "ms": 457.00411300000053,
+        "percent_kernel_time": 1.9778688390090386,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_pair_rms_norm_kernel",
+        "ms": 400.6790529999991,
+        "percent_kernel_time": 1.7340995208337397,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<88u, 256u, 64u>, Shape<88u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 365.2315670000003,
+        "percent_kernel_time": 1.5806862889037974,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_combine_kernel",
+        "ms": 363.0842220000006,
+        "percent_kernel_time": 1.5713927910089518,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 356.55990499999973,
+        "percent_kernel_time": 1.5431561889236687,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 327.71595199999945,
+        "percent_kernel_time": 1.418322398133384,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_k_group_tma_kernel",
+        "ms": 285.9559900000005,
+        "percent_kernel_time": 1.2375893911243214,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_attn_prologue_kernel",
+        "ms": 254.42261700000032,
+        "percent_kernel_time": 1.1011160551708892,
+        "category": "attention_prologue_cache_write"
+      },
+      {
+        "name": "nvjet_sm90_tss_192x128_64x5_1x2_h_bz_coopB_TNT",
+        "ms": 247.20682500000004,
+        "percent_kernel_time": 1.0698868173159308,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_gate_sink_kernel",
+        "ms": 220.70637099999982,
+        "percent_kernel_time": 0.9551954596340081,
+        "category": "attention_relative_bias_and_output_gate"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<88u, 256u, 64u>, Shape<88u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 203.80626599999997,
+        "percent_kernel_time": 0.8820534678999415,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+        "ms": 187.2464129999996,
+        "percent_kernel_time": 0.8103840533463988,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x192_64x6_1x2_h_bz_TNN",
+        "ms": 134.18900699999998,
+        "percent_kernel_time": 0.5807568201970764,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 116.36543499999993,
+        "percent_kernel_time": 0.5036181541417142,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 105.99347700000001,
+        "percent_kernel_time": 0.458729340356114,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 1, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 90.75664599999988,
+        "percent_kernel_time": 0.3927858348539061,
+        "category": "short_convolution"
+      },
+      {
+        "name": "nvjet_sm90_tss_256x128_64x4_1x2_h_bz_coopA_TNT",
+        "ms": 80.96923499999986,
+        "percent_kernel_time": 0.3504268829740259,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<3, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 68.81798200000003,
+        "percent_kernel_time": 0.2978374554832175,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<2, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 65.335893,
+        "percent_kernel_time": 0.28276731687429824,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 128u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 62.5564859999999,
+        "percent_kernel_time": 0.2707383168284633,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)",
+        "ms": 61.399940999999934,
+        "percent_kernel_time": 0.26573290385439746,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)",
+        "ms": 61.271139999999995,
+        "percent_kernel_time": 0.265175465798401,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x64_64x13_1x2_h_bz_TNT",
+        "ms": 48.75393399999999,
+        "percent_kernel_time": 0.21100222972764174,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_select_kernel",
+        "ms": 45.01364599999982,
+        "percent_kernel_time": 0.19481463124946402,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "nvjet_sm90_tss_512x16_64x3_2x1_v_bz_TNT",
+        "ms": 31.880315000000003,
+        "percent_kernel_time": 0.13797486679576637,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<4, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 28.086121000000006,
+        "percent_kernel_time": 0.12155396845309643,
+        "category": "short_convolution"
+      },
+      {
+        "name": "void vllm::inkling2::(anonymous namespace)::convMixKernel<1, 3, false, 288>(vllm::inkling2::(anonymous namespace)::ConvMixParams)",
+        "ms": 20.661263999999996,
+        "percent_kernel_time": 0.08941991784686451,
+        "category": "short_convolution"
+      },
+      {
+        "name": "_topk_log_softmax_kernel",
+        "ms": 19.703709999999997,
+        "percent_kernel_time": 0.08527571834319735,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "nvjet_sm90_tst_32x64_64x16_1x2_h_bz_TNN",
+        "ms": 17.872402000000005,
+        "percent_kernel_time": 0.07734999749125407,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 14.451762000000002,
+        "percent_kernel_time": 0.06254580410871469,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<72u, 256u, 64u>, Shape<72u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 13.670362999999998,
+        "percent_kernel_time": 0.059163986114151405,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_splitK_TNT",
+        "ms": 12.954690000000024,
+        "percent_kernel_time": 0.056066623781178125,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 12.906362999999997,
+        "percent_kernel_time": 0.055857469279798753,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_4x2_h_bz_TNT",
+        "ms": 11.890291999999997,
+        "percent_kernel_time": 0.05146001395728888,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x16_64x11_4x1_v_bz_TNT",
+        "ms": 11.491624999999987,
+        "percent_kernel_time": 0.049734622403884564,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x8_64x16_1x2_h_bz_TNT",
+        "ms": 9.836946999999945,
+        "percent_kernel_time": 0.04257333881431241,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_k_group_kernel",
+        "ms": 9.44509999999998,
+        "percent_kernel_time": 0.040877463549926975,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<8u, 256u, 64u>, Shape<8u, 64u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 7.723891999999994,
+        "percent_kernel_time": 0.03342824466586622,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<72u, 256u, 64u>, Shape<72u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<4u, 2u, 1u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 7.517047,
+        "percent_kernel_time": 0.032533039856178184,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_gumbel_sample_kernel",
+        "ms": 7.386672999999999,
+        "percent_kernel_time": 0.0319687940109401,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_attn_res_row_kernel",
+        "ms": 5.388627000000005,
+        "percent_kernel_time": 0.02332144749940742,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, __nv_bfloat16, float, __nv_bfloat16, false, float, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, __nv_bfloat16 const*, float*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, float const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+        "ms": 4.875067000000026,
+        "percent_kernel_time": 0.021098810345676948,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<2, at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, false>(int, at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>)",
+        "ms": 4.132124000000035,
+        "percent_kernel_time": 0.01788342613564496,
+        "category": "unclassified"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x16_64x16_1x1_h_bz_splitK_TNT",
+        "ms": 3.8184270000000042,
+        "percent_kernel_time": 0.01652577638252189,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_rms_norm_kernel",
+        "ms": 3.501369000000002,
+        "percent_kernel_time": 0.01515358055206876,
+        "category": "normalization_and_residual"
+      },
+      {
+        "name": "nvjet_sm90_tss_192x16_64x8_4x1_v_bz_TNT",
+        "ms": 2.788980999999993,
+        "percent_kernel_time": 0.012070435375902725,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockDigitCounts<float, unsigned int, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int*, unsigned int, unsigned int, int, int, unsigned int, unsigned int, unsigned int*, short*)",
+        "ms": 2.586576999999999,
+        "percent_kernel_time": 0.011194450777289774,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_ranks_kernel",
+        "ms": 2.564845,
+        "percent_kernel_time": 0.011100396819378586,
+        "category": "unclassified"
+      },
+      {
+        "name": "_rel_decode_combine_kernel",
+        "ms": 2.4194120000000097,
+        "percent_kernel_time": 0.010470977103710552,
+        "category": "attention_core"
+      },
+      {
+        "name": "nvjet_sm90_tss_64x16_64x16_4x1_v_bz_TNT",
+        "ms": 2.287173000000008,
+        "percent_kernel_time": 0.009898659721959286,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)",
+        "ms": 1.6302169999999998,
+        "percent_kernel_time": 0.00705541878815168,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::gatherTopK<float, unsigned int, 2>(at::cuda::detail::TensorInfo<float const, unsigned int>, unsigned int, unsigned int, bool, unsigned int, unsigned int, at::cuda::detail::TensorInfo<float, unsigned int>, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, unsigned int, unsigned int, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.5870689999999994,
+        "percent_kernel_time": 0.006868678489239836,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 2304u>, Shape<72u, 256u, 64u>, Shape<72u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 1.35012,
+        "percent_kernel_time": 0.0058431865293144085,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "_compute_slot_mappings_kernel",
+        "ms": 1.2583920000000002,
+        "percent_kernel_time": 0.0054461967699145405,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseWithinKCounts<unsigned int, float>(unsigned int*, short*, unsigned int*, unsigned int*, unsigned int, int, bool, unsigned int*, float*, unsigned int*, unsigned int*, unsigned int)",
+        "ms": 1.160844,
+        "percent_kernel_time": 0.005024018623111617,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 1.1409109999999996,
+        "percent_kernel_time": 0.004937750560206966,
+        "category": "unclassified"
+      },
+      {
+        "name": "at::native::mbtopk::computeDigitCumSum(short*, unsigned int*, unsigned int)",
+        "ms": 1.1236869999999994,
+        "percent_kernel_time": 0.004863206782779099,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_apply_write_kernel",
+        "ms": 1.1133920000000002,
+        "percent_kernel_time": 0.004818651035646038,
+        "category": "unclassified"
+      },
+      {
+        "name": "void flash::prepare_varlen_num_blocks_kernel<1, false>(int, int, int, int const*, int const*, int const*, int const*, int const*, int const*, int, int, int, int, int, cutlass::FastDivmod, cutlass::FastDivmod, int*, int*, int*, int*, int*, bool, bool, bool, int)",
+        "ms": 1.1042619999999994,
+        "percent_kernel_time": 0.004779137293895198,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_176x192_64x4_2x1_v_bz_coopB_TNN",
+        "ms": 1.081469,
+        "percent_kernel_time": 0.004680491432369808,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x184_64x5_2x1_v_bz_coopA_TNT",
+        "ms": 1.07904,
+        "percent_kernel_time": 0.004669978959345406,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_prepare_prefill_inputs_kernel",
+        "ms": 1.047317,
+        "percent_kernel_time": 0.004532684936392304,
+        "category": "unclassified"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x136_64x6_2x1_v_bz_TNT",
+        "ms": 0.9482189999999996,
+        "percent_kernel_time": 0.004103798542085131,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.944522,
+        "percent_kernel_time": 0.004087798289812094,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "ms": 0.912179,
+        "percent_kernel_time": 0.003947820967857293,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "ms": 0.9093019999999999,
+        "percent_kernel_time": 0.003935369594909082,
+        "category": "unclassified"
+      },
+      {
+        "name": "_seq_metadata_kernel",
+        "ms": 0.8284979999999998,
+        "percent_kernel_time": 0.0035856578327585166,
+        "category": "unclassified"
+      },
+      {
+        "name": "void humming<MmaOpClass, Shape<0u, 2304u, 1152u>, Shape<72u, 256u, 64u>, Shape<72u, 32u, 64u>, Shape<0u, 0u, 0u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 4u, 3u>, FloatingPointType<16u, 8u, 7u>, FloatingPointType<8u, 8u, 0u>, LayerConfig, ComputeConfig, TuningConfig>(KernelTensorParamType<TuningConfig::kUseTmaA>::Type, KernelTensorParamType<TuningConfig::kUseTmaB>::Type, KernelTensorParamType<TuningConfig::kUseTmaC>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS>::Type, KernelTensorParamType<TuningConfig::kUseTmaAS2>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS>::Type, KernelTensorParamType<TuningConfig::kUseTmaBZP>::Type, KernelTensorParamType<TuningConfig::kUseTmaBias>::Type, KernelTensorParamType<TuningConfig::kUseTmaBS2>::Type, unsigned int const*, unsigned int const*, unsigned int const*, unsigned int const*, CUtensorMap_st*, int*, unsigned int, unsigned int, bool)",
+        "ms": 0.7437180000000001,
+        "percent_kernel_time": 0.003218738333784148,
+        "category": "expert_gemm"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyKernel<at_cuda_detail::cub::detail::scan_by_key::policy_hub<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int, unsigned int, cuda::std::__4::plus<void> >::Policy1000, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long, unsigned int, unsigned int>(thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned int*, unsigned int*, unsigned int*, at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, int, cuda::std::__4::equal_to<void>, cuda::std::__4::plus<void>, at_cuda_detail::cub::NullType, unsigned long long)",
+        "ms": 0.7024850000000002,
+        "percent_kernel_time": 0.0030402859664662653,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_gather_block_tables_kernel",
+        "ms": 0.6356989999999999,
+        "percent_kernel_time": 0.0027512427291638076,
+        "category": "unclassified"
+      },
+      {
+        "name": "nvjet_sm90_tst_128x64_64x8_4x1_v_bz_TNT",
+        "ms": 0.611908,
+        "percent_kernel_time": 0.002648277621826002,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<int>, std::array<char*, 1ul>, 4, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "ms": 0.5864150000000005,
+        "percent_kernel_time": 0.0025379464259383698,
+        "category": "unclassified"
+      },
+      {
+        "name": "_combine_sampled_and_draft_tokens_kernel",
+        "ms": 0.5126919999999999,
+        "percent_kernel_time": 0.002218880535128183,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "_get_num_sampled_and_rejected_kernel",
+        "ms": 0.485499,
+        "percent_kernel_time": 0.0021011919064939533,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "nvjet_sm90_tss_192x104_64x5_2x1_v_bz_TNT",
+        "ms": 0.45506399999999997,
+        "percent_kernel_time": 0.001969472220821802,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::indexSelectSmallIndex<c10::BFloat16, long, unsigned int, 2, 2, -2>(at::cuda::detail::TensorInfo<c10::BFloat16, unsigned int>, at::cuda::detail::TensorInfo<c10::BFloat16 const, unsigned int>, at::cuda::detail::TensorInfo<long const, unsigned int>, int, int, unsigned int, long)",
+        "ms": 0.38908599999999993,
+        "percent_kernel_time": 0.0016839259280247874,
+        "category": "unclassified"
+      },
+      {
+        "name": "_post_update_kernel",
+        "ms": 0.3638990000000002,
+        "percent_kernel_time": 0.0015749190700315417,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "ms": 0.32712199999999964,
+        "percent_kernel_time": 0.001415751832312969,
+        "category": "unclassified"
+      },
+      {
+        "name": "memcpy32_post",
+        "ms": 0.3060120000000003,
+        "percent_kernel_time": 0.0013243898292067094,
+        "category": "unclassified"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x40_64x16_1x4_h_bz_TNT",
+        "ms": 0.27229999999999993,
+        "percent_kernel_time": 0.0011784876099400893,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::mbtopk::computeBlockwiseKthCounts<unsigned int>(unsigned int*, short*, unsigned int, unsigned int, unsigned int*)",
+        "ms": 0.2337199999999999,
+        "percent_kernel_time": 0.0010115171656085113,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "ms": 0.23343300000000003,
+        "percent_kernel_time": 0.0010102750578448215,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.22885700000000006,
+        "percent_kernel_time": 0.0009904705800516309,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        "ms": 0.21138600000000005,
+        "percent_kernel_time": 0.0009148578109247,
+        "category": "unclassified"
+      },
+      {
+        "name": "_prepare_pos_seq_lens_kernel",
+        "ms": 0.20889100000000002,
+        "percent_kernel_time": 0.000904059696393666,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+        "ms": 0.2027729999999999,
+        "percent_kernel_time": 0.0008775815943091504,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at_cuda_detail::cub::detail::scan_by_key::DeviceScanByKeyInitKernel<at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, unsigned long long>(at_cuda_detail::cub::ReduceByKeyScanTileState<unsigned int, int, true>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, cuda::std::__4::iterator_traits<thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::transform_iterator<at::native::mbtopk::BlockIdxToKey, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::counting_iterator<unsigned int, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default>, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default, thrust::THRUST_300001_SM_750_800_860_900_1000_1200_NS::use_default> >::value_type*, unsigned long long, int)",
+        "ms": 0.1985259999999998,
+        "percent_kernel_time": 0.0008592009961475062,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "nvjet_sm90_tss_384x88_64x3_2x1_v_bz_coopA_TNT",
+        "ms": 0.194934,
+        "percent_kernel_time": 0.000843655173544111,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "_gumbel_combine_kernel",
+        "ms": 0.17915999999999999,
+        "percent_kernel_time": 0.0007753868534589292,
+        "category": "expert_routing_dispatch_activation"
+      },
+      {
+        "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 2, 128, 1, 16>(at::native::(anonymous namespace)::OpaqueType<8u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<8u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "ms": 0.15763099999999997,
+        "percent_kernel_time": 0.0006822114595757113,
+        "category": "unclassified"
+      },
+      {
+        "name": "_log_scaling_tau_kernel",
+        "ms": 0.15635,
+        "percent_kernel_time": 0.0006766674176060704,
+        "category": "unclassified"
+      },
+      {
+        "name": "nvjet_sm90_tst_64x24_64x16_1x4_h_bz_splitK_TNT",
+        "ms": 0.155688,
+        "percent_kernel_time": 0.0006738023467365136,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<8, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)",
+        "ms": 0.10377700000000005,
+        "percent_kernel_time": 0.00044913664596677453,
+        "category": "unclassified"
+      },
+      {
+        "name": "void at::native::mbtopk::fill<unsigned int, unsigned int>(unsigned int*, unsigned int, unsigned int)",
+        "ms": 0.09781599999999997,
+        "percent_kernel_time": 0.00042333802443591536,
+        "category": "sampling_and_logprobs"
+      },
+      {
+        "name": "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)",
+        "ms": 0.0967399999999999,
+        "percent_kernel_time": 0.0004186812022974812,
+        "category": "unclassified"
+      },
+      {
+        "name": "nvjet_sm90_tst_8x64_64x16_4x2_h_bz_TNN",
+        "ms": 0.091995,
+        "percent_kernel_time": 0.0003981453091312468,
+        "category": "other_gemm_and_reduction"
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<bool>, std::array<char*, 1ul>, 4, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "ms": 0.0027840000000000005,
+        "percent_kernel_time": 1.204887809795523e-05,
+        "category": "unclassified"
+      }
+    ],
+    "iterations": {
+      "execute_context_0(0)_generation_16(16)": 32,
+      "execute_context_0(0)_generation_15(15)": 3,
+      "execute_context_1(8177)_generation_15(15)": 4,
+      "execute_context_1(8178)_generation_14(14)": 45,
+      "execute_context_2(8178)_generation_14(14)": 15,
+      "execute_context_1(900)_generation_15(15)": 1
+    },
+    "by_step_type": {
+      "decode_only": {
+        "attention_core": {
+          "ms": 244.78789900000018,
+          "percent_kernel_time": 41.935779493923306
+        },
+        "expert_gemm": {
+          "ms": 190.72561700000023,
+          "percent_kernel_time": 32.67411277693295
+        },
+        "other_gemm_and_reduction": {
+          "ms": 81.77082300000026,
+          "percent_kernel_time": 14.008548692043968
+        },
+        "short_convolution": {
+          "ms": 20.409344,
+          "percent_kernel_time": 3.496421812908432
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 20.05902300000047,
+          "percent_kernel_time": 3.436406655835365
+        },
+        "normalization_and_residual": {
+          "ms": 15.428310000000062,
+          "percent_kernel_time": 2.6430971823647784
+        },
+        "attention_prologue_cache_write": {
+          "ms": 8.453111999999999,
+          "percent_kernel_time": 1.4481428302525556
+        },
+        "unclassified": {
+          "ms": 1.894107000000001,
+          "percent_kernel_time": 0.32448848090279403
+        },
+        "sampling_and_logprobs": {
+          "ms": 0.19263999999999998,
+          "percent_kernel_time": 0.03300207483585363
+        }
+      },
+      "unassigned": {
+        "sampling_and_logprobs": {
+          "ms": 35.26660599999994,
+          "percent_kernel_time": 46.98730181528065
+        },
+        "other_gemm_and_reduction": {
+          "ms": 31.880315000000003,
+          "percent_kernel_time": 42.47559243073239
+        },
+        "unclassified": {
+          "ms": 7.729529000000005,
+          "percent_kernel_time": 10.298402744311865
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 0.17915999999999999,
+          "percent_kernel_time": 0.2387030096750931
+        }
+      },
+      "mixed_prefill_decode": {
+        "attention_core": {
+          "ms": 7500.270737999973,
+          "percent_kernel_time": 33.41308081219471
+        },
+        "expert_gemm": {
+          "ms": 6884.919839000015,
+          "percent_kernel_time": 30.671743861253514
+        },
+        "other_gemm_and_reduction": {
+          "ms": 2577.937095999981,
+          "percent_kernel_time": 11.484494830432109
+        },
+        "expert_routing_dispatch_activation": {
+          "ms": 1611.4666309999893,
+          "percent_kernel_time": 7.1789494871108985
+        },
+        "normalization_and_residual": {
+          "ms": 1549.3488020000038,
+          "percent_kernel_time": 6.902219737911461
+        },
+        "short_convolution": {
+          "ms": 1053.8898540000027,
+          "percent_kernel_time": 4.694991432835168
+        },
+        "attention_relative_bias_and_output_gate": {
+          "ms": 1011.9177679999979,
+          "percent_kernel_time": 4.508009289074779
+        },
+        "attention_prologue_cache_write": {
+          "ms": 245.96950500000045,
+          "percent_kernel_time": 1.0957736373783384
+        },
+        "unclassified": {
+          "ms": 11.068918000000107,
+          "percent_kernel_time": 0.04931110683294931
+        },
+        "sampling_and_logprobs": {
+          "ms": 0.32005199999999995,
+          "percent_kernel_time": 0.001425804976068929
+        }
+      }
+    },
+    "by_iteration_name": {
+      "execute_context_0(0)_generation_16(16)": {
+        "iterations": 32,
+        "categories": {
+          "attention_core": {
+            "ms": 224.5966990000002,
+            "ms_per_iteration": 7.018646843750006,
+            "percent_kernel_time": 42.01456008480639
+          },
+          "expert_gemm": {
+            "ms": 174.46903000000026,
+            "ms_per_iteration": 5.452157187500008,
+            "percent_kernel_time": 32.637343186744225
+          },
+          "other_gemm_and_reduction": {
+            "ms": 74.7663360000005,
+            "ms_per_iteration": 2.336448000000016,
+            "percent_kernel_time": 13.986290672031833
+          },
+          "short_convolution": {
+            "ms": 18.657718999999997,
+            "ms_per_iteration": 0.5830537187499999,
+            "percent_kernel_time": 3.490237654699159
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 18.346324000000294,
+            "ms_per_iteration": 0.5733226250000092,
+            "percent_kernel_time": 3.4319860241282405
+          },
+          "normalization_and_residual": {
+            "ms": 14.101411000000054,
+            "ms_per_iteration": 0.4406690937500017,
+            "percent_kernel_time": 2.6379042184411245
+          },
+          "attention_prologue_cache_write": {
+            "ms": 7.727082999999995,
+            "ms_per_iteration": 0.24147134374999984,
+            "percent_kernel_time": 1.4454798063785679
+          },
+          "unclassified": {
+            "ms": 1.7279970000000007,
+            "ms_per_iteration": 0.05399990625000002,
+            "percent_kernel_time": 0.3232506715642564
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.17612799999999998,
+            "ms_per_iteration": 0.005503999999999999,
+            "percent_kernel_time": 0.03294768120619962
+          }
+        }
+      },
+      "execute_context_0(0)_generation_15(15)": {
+        "iterations": 3,
+        "categories": {
+          "attention_core": {
+            "ms": 20.1912,
+            "ms_per_iteration": 6.7303999999999995,
+            "percent_kernel_time": 41.07897787091623
+          },
+          "expert_gemm": {
+            "ms": 16.256587000000007,
+            "ms_per_iteration": 5.418862333333336,
+            "percent_kernel_time": 33.07401133313646
+          },
+          "other_gemm_and_reduction": {
+            "ms": 7.004486999999996,
+            "ms_per_iteration": 2.3348289999999987,
+            "percent_kernel_time": 14.250622373614263
+          },
+          "short_convolution": {
+            "ms": 1.751624999999999,
+            "ms_per_iteration": 0.5838749999999997,
+            "percent_kernel_time": 3.563679455066743
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 1.712699000000002,
+            "ms_per_iteration": 0.5708996666666674,
+            "percent_kernel_time": 3.4844845437884056
+          },
+          "normalization_and_residual": {
+            "ms": 1.3268990000000005,
+            "ms_per_iteration": 0.4422996666666668,
+            "percent_kernel_time": 2.6995747978297926
+          },
+          "attention_prologue_cache_write": {
+            "ms": 0.7260289999999999,
+            "ms_per_iteration": 0.24200966666666665,
+            "percent_kernel_time": 1.4771053342368679
+          },
+          "unclassified": {
+            "ms": 0.1661099999999999,
+            "ms_per_iteration": 0.05536999999999997,
+            "percent_kernel_time": 0.33795064256398294
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.016512,
+            "ms_per_iteration": 0.005503999999999999,
+            "percent_kernel_time": 0.033593648847248754
+          }
+        }
+      },
+      "execute_context_1(8177)_generation_15(15)": {
+        "iterations": 4,
+        "categories": {
+          "attention_core": {
+            "ms": 455.18599000000006,
+            "ms_per_iteration": 113.79649750000002,
+            "percent_kernel_time": 32.772495141027456
+          },
+          "expert_gemm": {
+            "ms": 429.6135600000003,
+            "ms_per_iteration": 107.40339000000007,
+            "percent_kernel_time": 30.93133052627458
+          },
+          "other_gemm_and_reduction": {
+            "ms": 161.0143690000001,
+            "ms_per_iteration": 40.253592250000025,
+            "percent_kernel_time": 11.592717573948407
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 100.56882600000007,
+            "ms_per_iteration": 25.142206500000018,
+            "percent_kernel_time": 7.240757478989715
+          },
+          "normalization_and_residual": {
+            "ms": 96.83109999999994,
+            "ms_per_iteration": 24.207774999999984,
+            "percent_kernel_time": 6.97164856556842
+          },
+          "short_convolution": {
+            "ms": 66.40655100000002,
+            "ms_per_iteration": 16.601637750000005,
+            "percent_kernel_time": 4.78114093533479
+          },
+          "attention_relative_bias_and_output_gate": {
+            "ms": 63.373291999999985,
+            "ms_per_iteration": 15.843322999999996,
+            "percent_kernel_time": 4.5627522590071665
+          },
+          "attention_prologue_cache_write": {
+            "ms": 15.245163999999999,
+            "ms_per_iteration": 3.8112909999999998,
+            "percent_kernel_time": 1.0976217943662252
+          },
+          "unclassified": {
+            "ms": 0.668237,
+            "ms_per_iteration": 0.16705925,
+            "percent_kernel_time": 0.04811174842080434
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.019777999999999997,
+            "ms_per_iteration": 0.004944499999999999,
+            "percent_kernel_time": 0.0014239770624294497
+          }
+        }
+      },
+      "execute_context_1(8178)_generation_14(14)": {
+        "iterations": 45,
+        "categories": {
+          "attention_core": {
+            "ms": 6016.382058999973,
+            "ms_per_iteration": 133.69737908888828,
+            "percent_kernel_time": 36.465948384856524
+          },
+          "expert_gemm": {
+            "ms": 4825.689935999998,
+            "ms_per_iteration": 107.23755413333329,
+            "percent_kernel_time": 29.249033455954976
+          },
+          "other_gemm_and_reduction": {
+            "ms": 1808.2849649999898,
+            "ms_per_iteration": 40.18411033333311,
+            "percent_kernel_time": 10.960212558336467
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 1130.8837529999962,
+            "ms_per_iteration": 25.130750066666582,
+            "percent_kernel_time": 6.854409869878724
+          },
+          "normalization_and_residual": {
+            "ms": 1087.2638570000015,
+            "ms_per_iteration": 24.16141904444448,
+            "percent_kernel_time": 6.59002491884172
+          },
+          "short_convolution": {
+            "ms": 739.8953770000003,
+            "ms_per_iteration": 16.442119488888896,
+            "percent_kernel_time": 4.484586644146844
+          },
+          "attention_relative_bias_and_output_gate": {
+            "ms": 711.2085039999986,
+            "ms_per_iteration": 15.80463342222219,
+            "percent_kernel_time": 4.310712375544481
+          },
+          "attention_prologue_cache_write": {
+            "ms": 171.3376310000001,
+            "ms_per_iteration": 3.807502911111113,
+            "percent_kernel_time": 1.0384960840515707
+          },
+          "unclassified": {
+            "ms": 7.464910000000161,
+            "ms_per_iteration": 0.16588688888889247,
+            "percent_kernel_time": 0.04524563435102924
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.21944399999999992,
+            "ms_per_iteration": 0.004876533333333331,
+            "percent_kernel_time": 0.0013300740376678407
+          }
+        }
+      },
+      "execute_context_2(8178)_generation_14(14)": {
+        "iterations": 15,
+        "categories": {
+          "expert_gemm": {
+            "ms": 1606.3350949999997,
+            "ms_per_iteration": 107.08900633333332,
+            "percent_kernel_time": 35.85870651232297
+          },
+          "attention_core": {
+            "ms": 989.3340869999995,
+            "ms_per_iteration": 65.95560579999997,
+            "percent_kernel_time": 22.085205495911786
+          },
+          "other_gemm_and_reduction": {
+            "ms": 602.7869180000009,
+            "ms_per_iteration": 40.18579453333339,
+            "percent_kernel_time": 13.456195565489855
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 376.81937499999884,
+            "ms_per_iteration": 25.12129166666659,
+            "percent_kernel_time": 8.411853428553728
+          },
+          "normalization_and_residual": {
+            "ms": 362.23575899999986,
+            "ms_per_iteration": 24.149050599999992,
+            "percent_kernel_time": 8.08629893643054
+          },
+          "short_convolution": {
+            "ms": 245.14202499999965,
+            "ms_per_iteration": 16.34280166666664,
+            "percent_kernel_time": 5.47237992600263
+          },
+          "attention_relative_bias_and_output_gate": {
+            "ms": 236.99645699999996,
+            "ms_per_iteration": 15.799763799999997,
+            "percent_kernel_time": 5.290543935991992
+          },
+          "attention_prologue_cache_write": {
+            "ms": 57.08033599999994,
+            "ms_per_iteration": 3.805355733333329,
+            "percent_kernel_time": 1.2742216880026402
+          },
+          "unclassified": {
+            "ms": 2.817819,
+            "ms_per_iteration": 0.1878546,
+            "percent_kernel_time": 0.06290302990973837
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.07577199999999999,
+            "ms_per_iteration": 0.005051466666666666,
+            "percent_kernel_time": 0.0016914813841203762
+          }
+        }
+      },
+      "execute_context_1(900)_generation_15(15)": {
+        "iterations": 1,
+        "categories": {
+          "attention_core": {
+            "ms": 39.36860199999999,
+            "ms_per_iteration": 39.36860199999999,
+            "percent_kernel_time": 49.25492369988751
+          },
+          "expert_gemm": {
+            "ms": 23.281247999999998,
+            "ms_per_iteration": 23.281247999999998,
+            "percent_kernel_time": 29.127681340530174
+          },
+          "other_gemm_and_reduction": {
+            "ms": 5.850843999999996,
+            "ms_per_iteration": 5.850843999999996,
+            "percent_kernel_time": 7.320119591748381
+          },
+          "expert_routing_dispatch_activation": {
+            "ms": 3.1946770000000004,
+            "ms_per_iteration": 3.1946770000000004,
+            "percent_kernel_time": 3.9969306474429955
+          },
+          "normalization_and_residual": {
+            "ms": 3.018086,
+            "ms_per_iteration": 3.018086,
+            "percent_kernel_time": 3.7759937640076404
+          },
+          "short_convolution": {
+            "ms": 2.4459009999999997,
+            "ms_per_iteration": 2.4459009999999997,
+            "percent_kernel_time": 3.0601205278378587
+          },
+          "attention_prologue_cache_write": {
+            "ms": 2.3063740000000004,
+            "ms_per_iteration": 2.3063740000000004,
+            "percent_kernel_time": 2.8855552298606995
+          },
+          "attention_relative_bias_and_output_gate": {
+            "ms": 0.33951499999999996,
+            "ms_per_iteration": 0.33951499999999996,
+            "percent_kernel_time": 0.4247746826256952
+          },
+          "unclassified": {
+            "ms": 0.117952,
+            "ms_per_iteration": 0.117952,
+            "percent_kernel_time": 0.14757234103078218
+          },
+          "sampling_and_logprobs": {
+            "ms": 0.005058,
+            "ms_per_iteration": 0.005058,
+            "percent_kernel_time": 0.006328175028263159
+          }
+        }
+      }
+    },
+    "caveat": "Profiled sample, not unprofiled throughput. Shares use summed kernel durations; GPU activity uses interval union. Memory reads and arithmetic overlap inside attention. Unclassified kernels are retained.",
+    "run_id": "0027d9da010e4d5a9654fb6b66716908",
+    "config": {
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "input_lengths": [
+        512,
+        2048,
+        8192,
+        32768,
+        65536,
+        131072
+      ],
+      "output_lengths": [
+        512
+      ],
+      "concurrencies": [
+        16
+      ],
+      "requests": 128,
+      "repeats": 1,
+      "seed": 42,
+      "max_model_len": 131584,
+      "max_num_seqs": 64,
+      "max_num_batched_tokens": 8192,
+      "gpu_memory_utilization": 0.9,
+      "request_timeout_s": 900,
+      "run_timeout_s": 2699,
+      "warmup_requests": 4,
+      "prefix_caching": false,
+      "speculative_tokens": 0,
+      "temperature": 0.0,
+      "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+      "screening": false,
+      "reasoning_effort": "high",
+      "omp_num_threads": 1,
+      "engine": "vllm",
+      "request_api": "completions",
+      "measure_input_lengths": [
+        32768
+      ],
+      "quality_probe": false,
+      "kv_cache_dtype": "bfloat16",
+      "steady_state": true,
+      "steady_windows": 1,
+      "steady_warmup_s": 300,
+      "steady_max_warmup_s": 1800,
+      "steady_window_s": 60,
+      "steady_warmup_completions_per_client": 2,
+      "enforce_eager": false,
+      "profile_gpu": true
+    }
+  }
+]

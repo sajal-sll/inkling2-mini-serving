@@ -1,0 +1,6 @@
+{
+  "control": {"packed_v": true, "block_m": 64, "block_n": 64, "warps": 4, "stages": 2},
+  "interior": {"packed_v": true, "block_m": 64, "block_n": 64, "warps": 4, "stages": 2, "interior": true},
+  "interior-lifetime": {"packed_v": true, "block_m": 64, "block_n": 64, "warps": 4, "stages": 2, "interior": true, "lifetime": "both"},
+  "tma-transposed": {"block_m": 64, "block_n": 64, "warps": 4, "stages": 2, "tma": true, "v_layout": "transposed"}
+}

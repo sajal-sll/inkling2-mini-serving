@@ -1,0 +1,493 @@
+{
+  "status": "measured",
+  "mode": "native_fp8_attention",
+  "cases": [
+    {
+      "query_length": 1,
+      "kv_length": 2048,
+      "window": 0,
+      "batch": 2,
+      "max_abs": 0.0012202244251966476,
+      "relative_rmse": 0.026516199111938477,
+      "lse_max_abs": 0.000461578369140625,
+      "finite": true,
+      "cache_only_bf16_math_ms": 0.040119999647140504,
+      "native_fp8_math_ms": 0.03978880047798157,
+      "speedup": 1.0083239294771456,
+      "sustained": {
+        "warmups": [
+          {
+            "calls": 259600,
+            "cuda_ms_per_call": 0.03844577434250313,
+            "wall_s": 10.005467891693115,
+            "wall_calls_per_s": 25945.81311040225,
+            "mean_gpu_utilization": 94.73684210526316,
+            "mean_power_w": 151.13315789473685,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 32.0
+          },
+          {
+            "calls": 261600,
+            "cuda_ms_per_call": 0.03814764478702429,
+            "wall_s": 10.006359815597534,
+            "wall_calls_per_s": 26143.373296673566,
+            "mean_gpu_utilization": 100.0,
+            "mean_power_w": 152.0636842105263,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 32.53
+          }
+        ],
+        "windows": [
+          [
+            {
+              "calls": 259600,
+              "cuda_ms_per_call": 0.0384439834773265,
+              "wall_s": 10.006932735443115,
+              "wall_calls_per_s": 25942.015087253876,
+              "mean_gpu_utilization": 99.89473684210526,
+              "mean_power_w": 154.53052631578947,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 33.06,
+              "useful_matmul_tflops": 1.3057043717823513,
+              "matmul_mfu": 0.0013202268673229032
+            },
+            {
+              "calls": 259600,
+              "cuda_ms_per_call": 0.03844291230195843,
+              "wall_s": 10.004881858825684,
+              "wall_calls_per_s": 25947.332878398465,
+              "mean_gpu_utilization": 99.94736842105263,
+              "mean_power_w": 154.21842105263158,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 33.41,
+              "useful_matmul_tflops": 1.3059720249743785,
+              "matmul_mfu": 0.0013204974974462876
+            },
+            {
+              "calls": 259600,
+              "cuda_ms_per_call": 0.03844422424151828,
+              "wall_s": 10.005239963531494,
+              "wall_calls_per_s": 25946.404178832952,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 154.42263157894737,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 33.44,
+              "useful_matmul_tflops": 1.3059252819947493,
+              "matmul_mfu": 0.0013204502345750752
+            }
+          ],
+          [
+            {
+              "calls": 261600,
+              "cuda_ms_per_call": 0.038148339059010196,
+              "wall_s": 10.004589796066284,
+              "wall_calls_per_s": 26147.998601887586,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 152.44210526315788,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 33.12,
+              "useful_matmul_tflops": 1.3160718615346982,
+              "matmul_mfu": 0.0006650186263439607
+            },
+            {
+              "calls": 261600,
+              "cuda_ms_per_call": 0.03814973002544601,
+              "wall_s": 10.004823207855225,
+              "wall_calls_per_s": 26147.38857100507,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 152.0077777777778,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 33.22,
+              "useful_matmul_tflops": 1.3160411576750504,
+              "matmul_mfu": 0.000665003111508363
+            },
+            {
+              "calls": 261600,
+              "cuda_ms_per_call": 0.03815205237734209,
+              "wall_s": 10.005765199661255,
+              "wall_calls_per_s": 26144.92692761334,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 152.0511111111111,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 33.47,
+              "useful_matmul_tflops": 1.315917259106356,
+              "matmul_mfu": 0.0006649405048541465
+            }
+          ]
+        ],
+        "useful_flops_per_call": 50331648,
+        "convention": "4*batch*query_heads*head_dim*visible_query_key_pairs; excludes softmax, bias, quantization and masked padding; wall-time denominator; fixed synthetic tensors and warm caches"
+      }
+    },
+    {
+      "query_length": 128,
+      "kv_length": 2048,
+      "window": 0,
+      "batch": 2,
+      "max_abs": 0.0016246759332716465,
+      "relative_rmse": 0.027157669886946678,
+      "lse_max_abs": 0.0008668899536132812,
+      "finite": true,
+      "cache_only_bf16_math_ms": 0.12350879907608033,
+      "native_fp8_math_ms": 0.1449455976486206,
+      "speedup": 0.852104521142424,
+      "sustained": {
+        "warmups": [
+          {
+            "calls": 85000,
+            "cuda_ms_per_call": 0.1176144806805779,
+            "wall_s": 10.007118463516235,
+            "wall_calls_per_s": 8493.953610111783,
+            "mean_gpu_utilization": 94.73684210526316,
+            "mean_power_w": 256.4478947368421,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 39.03
+          },
+          {
+            "calls": 72800,
+            "cuda_ms_per_call": 0.13735253742762973,
+            "wall_s": 10.007926940917969,
+            "wall_calls_per_s": 7274.233757877781,
+            "mean_gpu_utilization": 100.0,
+            "mean_power_w": 242.32210526315788,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 38.69
+          }
+        ],
+        "windows": [
+          [
+            {
+              "calls": 85000,
+              "cuda_ms_per_call": 0.11758272705078125,
+              "wall_s": 10.003950595855713,
+              "wall_calls_per_s": 8496.643319611407,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 267.12684210526317,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 39.81,
+              "useful_matmul_tflops": 53.041971596683126,
+              "matmul_mfu": 0.05363192274689901
+            },
+            {
+              "calls": 85000,
+              "cuda_ms_per_call": 0.11761786510243136,
+              "wall_s": 10.006950616836548,
+              "wall_calls_per_s": 8494.096079278012,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 267.90722222222223,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 40.88,
+              "useful_matmul_tflops": 53.02606994654536,
+              "matmul_mfu": 0.05361584423310957
+            },
+            {
+              "calls": 85000,
+              "cuda_ms_per_call": 0.11759281023810891,
+              "wall_s": 10.005942344665527,
+              "wall_calls_per_s": 8494.952006725893,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 269.65526315789475,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 41.25,
+              "useful_matmul_tflops": 53.031413242441346,
+              "matmul_mfu": 0.05362124695899024
+            }
+          ],
+          [
+            {
+              "calls": 72800,
+              "cuda_ms_per_call": 0.13736338301019355,
+              "wall_s": 10.008724212646484,
+              "wall_calls_per_s": 7273.654309308858,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 241.73333333333332,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 38.91,
+              "useful_matmul_tflops": 45.40722150686881,
+              "matmul_mfu": 0.022944528300590607
+            },
+            {
+              "calls": 72800,
+              "cuda_ms_per_call": 0.13736519250240956,
+              "wall_s": 10.00934386253357,
+              "wall_calls_per_s": 7273.204018147582,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 240.86368421052632,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 39.19,
+              "useful_matmul_tflops": 45.404410475489925,
+              "matmul_mfu": 0.022943107870383995
+            },
+            {
+              "calls": 72800,
+              "cuda_ms_per_call": 0.13739200392922202,
+              "wall_s": 10.010910987854004,
+              "wall_calls_per_s": 7272.065458211194,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 243.34,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 40.62,
+              "useful_matmul_tflops": 45.39730279054478,
+              "matmul_mfu": 0.022939516316596655
+            }
+          ]
+        ],
+        "useful_flops_per_call": 6242697216,
+        "convention": "4*batch*query_heads*head_dim*visible_query_key_pairs; excludes softmax, bias, quantization and masked padding; wall-time denominator; fixed synthetic tensors and warm caches"
+      }
+    },
+    {
+      "query_length": 128,
+      "kv_length": 32768,
+      "window": 0,
+      "batch": 2,
+      "max_abs": 0.00034848848008550704,
+      "relative_rmse": 0.026446906849741936,
+      "lse_max_abs": 0.0005741119384765625,
+      "finite": true,
+      "cache_only_bf16_math_ms": 1.8892656326293946,
+      "native_fp8_math_ms": 2.238916778564453,
+      "speedup": 0.8438302176826565,
+      "sustained": {
+        "warmups": [
+          {
+            "calls": 5400,
+            "cuda_ms_per_call": 1.88969403302228,
+            "wall_s": 10.206297397613525,
+            "wall_calls_per_s": 529.0851118313138,
+            "mean_gpu_utilization": 100.0,
+            "mean_power_w": 264.1285,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 40.97
+          },
+          {
+            "calls": 4600,
+            "cuda_ms_per_call": 2.2385968481976053,
+            "wall_s": 10.299795150756836,
+            "wall_calls_per_s": 446.61082406692225,
+            "mean_gpu_utilization": 100.0,
+            "mean_power_w": 239.3921052631579,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 39.94
+          }
+        ],
+        "windows": [
+          [
+            {
+              "calls": 5400,
+              "cuda_ms_per_call": 1.8896046391239874,
+              "wall_s": 10.206120729446411,
+              "wall_calls_per_s": 529.0942703058639,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 265.3073684210526,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 41.12,
+              "useful_matmul_tflops": 54.43293354619503,
+              "matmul_mfu": 0.05503835545621338
+            },
+            {
+              "calls": 5400,
+              "cuda_ms_per_call": 1.889505315709997,
+              "wall_s": 10.204891443252563,
+              "wall_calls_per_s": 529.1580052593758,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 264.1257894736842,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 40.53,
+              "useful_matmul_tflops": 54.43949056388316,
+              "matmul_mfu": 0.05504498540331968
+            },
+            {
+              "calls": 5400,
+              "cuda_ms_per_call": 1.889399493182147,
+              "wall_s": 10.203608274459839,
+              "wall_calls_per_s": 529.2245502521378,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 265.8884210526316,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 40.41,
+              "useful_matmul_tflops": 54.44633667689578,
+              "matmul_mfu": 0.05505190766116864
+            }
+          ],
+          [
+            {
+              "calls": 4600,
+              "cuda_ms_per_call": 2.238578643798828,
+              "wall_s": 10.299392700195312,
+              "wall_calls_per_s": 446.6282754625686,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 239.65473684210525,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 40.16,
+              "useful_matmul_tflops": 45.948876414880814,
+              "matmul_mfu": 0.023218229618433964
+            },
+            {
+              "calls": 4600,
+              "cuda_ms_per_call": 2.2385948313837467,
+              "wall_s": 10.299009799957275,
+              "wall_calls_per_s": 446.6448803669536,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 238.52473684210526,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 39.72,
+              "useful_matmul_tflops": 45.95058471850014,
+              "matmul_mfu": 0.023219092834007145
+            },
+            {
+              "calls": 4600,
+              "cuda_ms_per_call": 2.2385444375743035,
+              "wall_s": 10.29807186126709,
+              "wall_calls_per_s": 446.68556036217143,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 240.16736842105263,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 39.81,
+              "useful_matmul_tflops": 45.95476985449693,
+              "matmul_mfu": 0.02322120760712326
+            }
+          ]
+        ],
+        "useful_flops_per_call": 102879461376,
+        "convention": "4*batch*query_heads*head_dim*visible_query_key_pairs; excludes softmax, bias, quantization and masked padding; wall-time denominator; fixed synthetic tensors and warm caches"
+      }
+    },
+    {
+      "query_length": 128,
+      "kv_length": 32768,
+      "window": 1024,
+      "batch": 2,
+      "max_abs": 0.0020864978432655334,
+      "relative_rmse": 0.027013715356588364,
+      "lse_max_abs": 0.0009598731994628906,
+      "finite": true,
+      "cache_only_bf16_math_ms": 0.07854239940643311,
+      "native_fp8_math_ms": 0.08648800253868102,
+      "speedup": 0.9081305741950242,
+      "sustained": {
+        "warmups": [
+          {
+            "calls": 132800,
+            "cuda_ms_per_call": 0.07528965142836054,
+            "wall_s": 10.011484622955322,
+            "wall_calls_per_s": 13264.765916485854,
+            "mean_gpu_utilization": 94.73684210526316,
+            "mean_power_w": 244.70105263157896,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 41.53
+          },
+          {
+            "calls": 121200,
+            "cuda_ms_per_call": 0.08253166327775509,
+            "wall_s": 10.015740394592285,
+            "wall_calls_per_s": 12100.952623077023,
+            "mean_gpu_utilization": 100.0,
+            "mean_power_w": 240.26947368421054,
+            "mean_sm_clock_mhz": 1980.0,
+            "max_temperature_c": 41.53
+          }
+        ],
+        "windows": [
+          [
+            {
+              "calls": 132800,
+              "cuda_ms_per_call": 0.07528127167598311,
+              "wall_s": 10.01146936416626,
+              "wall_calls_per_s": 13264.786133724476,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 254.65842105263158,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 42.25,
+              "useful_matmul_tflops": 42.72886697458568,
+              "matmul_mfu": 0.04320411220888339
+            },
+            {
+              "calls": 132600,
+              "cuda_ms_per_call": 0.0753286124929943,
+              "wall_s": 10.002304553985596,
+              "wall_calls_per_s": 13256.944865487341,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 255.2463157894737,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 43.09,
+              "useful_matmul_tflops": 42.70360848160744,
+              "matmul_mfu": 0.043178572782211766
+            },
+            {
+              "calls": 132600,
+              "cuda_ms_per_call": 0.07531845343778217,
+              "wall_s": 10.00038480758667,
+              "wall_calls_per_s": 13259.489764774315,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 255.475,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 41.97,
+              "useful_matmul_tflops": 42.71180617601431,
+              "matmul_mfu": 0.04318686165421063
+            }
+          ],
+          [
+            {
+              "calls": 121000,
+              "cuda_ms_per_call": 0.08259363576400379,
+              "wall_s": 10.006935358047485,
+              "wall_calls_per_s": 12091.6140327311,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 240.4038888888889,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 42.06,
+              "useful_matmul_tflops": 38.94981511982606,
+              "matmul_mfu": 0.019681563981721103
+            },
+            {
+              "calls": 121000,
+              "cuda_ms_per_call": 0.08259822375715271,
+              "wall_s": 10.006586074829102,
+              "wall_calls_per_s": 12092.036094544514,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 239.95368421052632,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 42.47,
+              "useful_matmul_tflops": 38.95117467609019,
+              "matmul_mfu": 0.01968225097326437
+            },
+            {
+              "calls": 121000,
+              "cuda_ms_per_call": 0.08257087352847264,
+              "wall_s": 10.002921104431152,
+              "wall_calls_per_s": 12096.46649581178,
+              "mean_gpu_utilization": 100.0,
+              "mean_power_w": 239.6942105263158,
+              "mean_sm_clock_mhz": 1980.0,
+              "max_temperature_c": 40.72,
+              "useful_matmul_tflops": 38.96544599750349,
+              "matmul_mfu": 0.019689462353463107
+            }
+          ]
+        ],
+        "useful_flops_per_call": 3221225472,
+        "convention": "4*batch*query_heads*head_dim*visible_query_key_pairs; excludes softmax, bias, quantization and masked padding; wall-time denominator; fixed synthetic tensors and warm caches"
+      }
+    }
+  ],
+  "started_at": 1796153892.9034772,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "source_sha256": "e3b52dc2a0ee1bd71862aeb4d3c456c97b3d7b63aa9b7f7468c2eda25f5c07cd",
+  "fp8_mma_instructions": [
+    "wgmma.mma_async.sync.aligned.m64n128k32.f32.e4m3.e4m3 {%r1020,%r1021,%r1022,%r1023,%r1024,%r1025,%r1026,%r1027,%r1028,%r1029,%r1030,%r1031,%r1032,%r1033,%r1034,%r1035,%r1036,%r1037,%r1038,%r1039,%r1040,%r1041,%r1042,%r1043,%r1044,%r1045,%r1046,%r1047,%r1048,%r1049,%r1050,%r1051,%r1052,%r1053,%r1054,%r1055,%r1056,%r1057,%r1058,%r1059,%r1060,%r1061,%r1062,%r1063,%r1064,%r1065,%r1066,%r1067,%r1068,%r1069,%r1070,%r1071,%r1072,%r1073,%r1074,%r1075,%r1076,%r1077,%r1078,%r1079,%r1080,%r1081,%r1082,%r1083}, {%r1004,%r1006,%r1008,%r1010}, %rd183, 0, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n128k32.f32.e4m3.e4m3 {%r1020,%r1021,%r1022,%r1023,%r1024,%r1025,%r1026,%r1027,%r1028,%r1029,%r1030,%r1031,%r1032,%r1033,%r1034,%r1035,%r1036,%r1037,%r1038,%r1039,%r1040,%r1041,%r1042,%r1043,%r1044,%r1045,%r1046,%r1047,%r1048,%r1049,%r1050,%r1051,%r1052,%r1053,%r1054,%r1055,%r1056,%r1057,%r1058,%r1059,%r1060,%r1061,%r1062,%r1063,%r1064,%r1065,%r1066,%r1067,%r1068,%r1069,%r1070,%r1071,%r1072,%r1073,%r1074,%r1075,%r1076,%r1077,%r1078,%r1079,%r1080,%r1081,%r1082,%r1083}, {%r1012,%r1014,%r1016,%r1018}, %rd184, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n128k32.f32.e4m3.e4m3 {%r1029,%r1030,%r1031,%r1032,%r1033,%r1034,%r1035,%r1036,%r1037,%r1038,%r1039,%r1040,%r1041,%r1042,%r1043,%r1044,%r1045,%r1046,%r1047,%r1048,%r1049,%r1050,%r1051,%r1052,%r1053,%r1054,%r1055,%r1056,%r1057,%r1058,%r1059,%r1060,%r1061,%r1062,%r1063,%r1064,%r1065,%r1066,%r1067,%r1068,%r1069,%r1070,%r1071,%r1072,%r1073,%r1074,%r1075,%r1076,%r1077,%r1078,%r1079,%r1080,%r1081,%r1082,%r1083,%r1084,%r1085,%r1086,%r1087,%r1088,%r1089,%r1090,%r1091,%r1092}, {%r1013,%r1015,%r1017,%r1019}, %rd154, 0, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n128k32.f32.e4m3.e4m3 {%r1029,%r1030,%r1031,%r1032,%r1033,%r1034,%r1035,%r1036,%r1037,%r1038,%r1039,%r1040,%r1041,%r1042,%r1043,%r1044,%r1045,%r1046,%r1047,%r1048,%r1049,%r1050,%r1051,%r1052,%r1053,%r1054,%r1055,%r1056,%r1057,%r1058,%r1059,%r1060,%r1061,%r1062,%r1063,%r1064,%r1065,%r1066,%r1067,%r1068,%r1069,%r1070,%r1071,%r1072,%r1073,%r1074,%r1075,%r1076,%r1077,%r1078,%r1079,%r1080,%r1081,%r1082,%r1083,%r1084,%r1085,%r1086,%r1087,%r1088,%r1089,%r1090,%r1091,%r1092}, {%r1021,%r1023,%r1025,%r1027}, %rd155, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r842,%r843,%r844,%r845,%r846,%r847,%r848,%r849,%r850,%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873}, {%r810,%r812,%r814,%r816}, %rd144, 0, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r842,%r843,%r844,%r845,%r846,%r847,%r848,%r849,%r850,%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873}, {%r818,%r820,%r822,%r824}, %rd145, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r842,%r843,%r844,%r845,%r846,%r847,%r848,%r849,%r850,%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873}, {%r826,%r828,%r830,%r832}, %rd146, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r842,%r843,%r844,%r845,%r846,%r847,%r848,%r849,%r850,%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873}, {%r834,%r836,%r838,%r840}, %rd147, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873,%r874,%r875,%r876,%r877,%r878,%r879,%r880,%r881,%r882}, {%r819,%r821,%r823,%r825}, %rd115, 0, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873,%r874,%r875,%r876,%r877,%r878,%r879,%r880,%r881,%r882}, {%r827,%r829,%r831,%r833}, %rd116, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873,%r874,%r875,%r876,%r877,%r878,%r879,%r880,%r881,%r882}, {%r835,%r837,%r839,%r841}, %rd117, %p28, 1, 1;",
+    "wgmma.mma_async.sync.aligned.m64n64k32.f32.e4m3.e4m3 {%r851,%r852,%r853,%r854,%r855,%r856,%r857,%r858,%r859,%r860,%r861,%r862,%r863,%r864,%r865,%r866,%r867,%r868,%r869,%r870,%r871,%r872,%r873,%r874,%r875,%r876,%r877,%r878,%r879,%r880,%r881,%r882}, {%r843,%r845,%r847,%r849}, %rd118, %p28, 1, 1;"
+  ],
+  "limitations": "Synthetic inputs; unit KV scales; no model quality, gated/split decode, or serving integration validation. Timing compares identical quantized KV with BF16 versus FP8 math.",
+  "finished_at": 1796154222.4864728
+}

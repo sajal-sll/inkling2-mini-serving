@@ -1,0 +1,79 @@
+{
+  "mode": "fused",
+  "started_at": 1796088663.787681,
+  "cases": [
+    {
+      "query_length": 1,
+      "kv_lengths": [
+        127,
+        257
+      ],
+      "window_left": -1,
+      "query_heads": 4,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.00023032334866002202,
+      "first_call_s": 5.027235851,
+      "fused_max_abs": 0.00023285066708922386,
+      "status": "passed"
+    },
+    {
+      "query_length": 16,
+      "kv_lengths": [
+        129,
+        511
+      ],
+      "window_left": 1023,
+      "query_heads": 4,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.00032410770654678345,
+      "first_call_s": 6.3786577300000005,
+      "fused_max_abs": 0.00033341720700263977,
+      "status": "passed"
+    },
+    {
+      "query_length": 1,
+      "kv_lengths": [
+        1025,
+        1537
+      ],
+      "window_left": 1023,
+      "query_heads": 24,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.00014746282249689102,
+      "first_call_s": 6.539976043999999,
+      "fused_max_abs": 0.0002078525722026825,
+      "status": "passed"
+    },
+    {
+      "query_length": 32,
+      "kv_lengths": [
+        511,
+        1025
+      ],
+      "window_left": -1,
+      "query_heads": 24,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.0001624133437871933,
+      "first_call_s": 4.775818440999998,
+      "fused_max_abs": 0.0002622203901410103,
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "patches": {
+    "kernels/ops/attention/flash_attn/cute/interface.py": {
+      "before_sha256": "13a1511e30eacc4cdf7bd62e935b641bfd1df6ef9b85dd1a06b05402883904fd",
+      "after_sha256": "df7819339ee7ffab7bb03a8ee96b8b5b36e499d6405c9b6989769ca9f8632bbe"
+    },
+    "kernels/ops/attention/flash_attn/cute/flash_fwd_sm90.py": {
+      "before_sha256": "0242785e0c49b314760cea0cc770319043175a716465c8b76968f8f9fdfb7864",
+      "after_sha256": "56f3592fc83b9fe66f35324bad90ed8579bafadd4e86cfc7d1d086795895aeb3"
+    }
+  },
+  "finished_at": 1796088747.9601903
+}

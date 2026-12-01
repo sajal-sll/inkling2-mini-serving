@@ -1,0 +1,50 @@
+{
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "input_lengths": [
+    512,
+    2048,
+    8192,
+    32768,
+    65536,
+    131072
+  ],
+  "output_lengths": [
+    512
+  ],
+  "concurrencies": [
+    64
+  ],
+  "requests": 128,
+  "repeats": 1,
+  "seed": 42,
+  "max_model_len": 131584,
+  "max_num_seqs": 64,
+  "max_num_batched_tokens": 8192,
+  "gpu_memory_utilization": 0.9,
+  "request_timeout_s": 600,
+  "run_timeout_s": 3600,
+  "warmup_requests": 4,
+  "prefix_caching": false,
+  "speculative_tokens": 0,
+  "temperature": 0.0,
+  "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "screening": false,
+  "reasoning_effort": "high",
+  "omp_num_threads": 1,
+  "engine": "vllm",
+  "request_api": "completions",
+  "measure_input_lengths": [
+    2048
+  ],
+  "quality_probe": false,
+  "kv_cache_dtype": "fp8_e4m3",
+  "steady_state": true,
+  "steady_windows": 3,
+  "steady_warmup_s": 180,
+  "steady_max_warmup_s": 600,
+  "steady_window_s": 300,
+  "steady_warmup_completions_per_client": 2,
+  "enforce_eager": false,
+  "experimental_vllm_fp8": true
+}

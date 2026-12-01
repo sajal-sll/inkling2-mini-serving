@@ -1,0 +1,48 @@
+[
+  {
+    "run_id": "fe864c478a024c20bbdeef0b5030cc03",
+    "metrics": {
+      "num_requests_running": {
+        "samples": 1652,
+        "mean": 58.92009685230024,
+        "min": 58.0,
+        "max": 59.0
+      },
+      "num_requests_waiting": {
+        "samples": 1652,
+        "mean": 4.809322033898305,
+        "min": 4.0,
+        "max": 5.0
+      },
+      "kv_cache_usage_perc": {
+        "samples": 1652,
+        "mean": 0.9308120829469704,
+        "min": 0.711500310602569,
+        "max": 0.9934673266136305
+      }
+    }
+  },
+  {
+    "run_id": "28f788cd0a8b4e229d86b35b0fb8ca83",
+    "metrics": {
+      "num_requests_running": {
+        "samples": 1644,
+        "mean": 27.93978102189781,
+        "min": 27.0,
+        "max": 28.0
+      },
+      "num_requests_waiting": {
+        "samples": 1644,
+        "mean": 35.82542579075426,
+        "min": 35.0,
+        "max": 36.0
+      },
+      "kv_cache_usage_perc": {
+        "samples": 1644,
+        "mean": 0.8814175100426968,
+        "min": 0.6617535146393239,
+        "max": 0.9821764729442864
+      }
+    }
+  }
+]

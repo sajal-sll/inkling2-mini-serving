@@ -1,0 +1,5 @@
+{
+  "baseline": {},
+  "packed": {"packed_v": true},
+  "packed-m64n64w4": {"packed_v": true, "block_m": 64, "block_n": 64, "warps": 4}
+}

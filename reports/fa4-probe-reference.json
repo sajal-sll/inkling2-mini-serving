@@ -1,0 +1,61 @@
+{
+  "mode": "reference",
+  "started_at": 1796088425.755272,
+  "cases": [
+    {
+      "query_length": 1,
+      "kv_lengths": [
+        127,
+        257
+      ],
+      "window_left": -1,
+      "query_heads": 4,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.0003968477249145508,
+      "status": "passed"
+    },
+    {
+      "query_length": 16,
+      "kv_lengths": [
+        129,
+        511
+      ],
+      "window_left": 1023,
+      "query_heads": 4,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.00047676265239715576,
+      "status": "passed"
+    },
+    {
+      "query_length": 1,
+      "kv_lengths": [
+        1025,
+        1537
+      ],
+      "window_left": 1023,
+      "query_heads": 24,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.0003279000520706177,
+      "status": "passed"
+    },
+    {
+      "query_length": 32,
+      "kv_lengths": [
+        511,
+        1025
+      ],
+      "window_left": -1,
+      "query_heads": 24,
+      "head_dim": 128,
+      "bias_callback_max_abs": 0.0,
+      "reference_dense_max_abs": 0.00033704936504364014,
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "finished_at": 1796088504.104033
+}

@@ -1,0 +1,48 @@
+{
+  "mode": "vllm_fp8_loader",
+  "started_at": 1796150873.1355057,
+  "cases": [
+    {
+      "query_length": 1,
+      "kv_lengths": [
+        127,
+        257
+      ],
+      "window": 0,
+      "fp8_reference_max_abs": 0.0,
+      "dense_reference_max_abs": 0.00028984155505895615,
+      "gated_split1_max_abs": 0.0,
+      "gated_split2_max_abs": 0.0,
+      "gated_split4_max_abs": 0.0,
+      "status": "passed"
+    },
+    {
+      "query_length": 16,
+      "kv_lengths": [
+        129,
+        511
+      ],
+      "window": 1024,
+      "fp8_reference_max_abs": 0.0,
+      "dense_reference_max_abs": 0.0003265291452407837,
+      "gated_split1_max_abs": 0.0,
+      "gated_split2_max_abs": 0.0,
+      "gated_split4_max_abs": 0.0,
+      "status": "passed"
+    },
+    {
+      "query_length": 32,
+      "kv_lengths": [
+        1025,
+        1537
+      ],
+      "window": 0,
+      "fp8_reference_max_abs": 0.0,
+      "dense_reference_max_abs": 0.00013004429638385773,
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "finished_at": 1796150888.8877404
+}

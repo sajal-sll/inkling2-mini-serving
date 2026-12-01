@@ -1,0 +1,5 @@
+{
+  "image": "vllm/vllm-openai@sha256:8d9ecb2413bc35d32ab21e5369aa989d1833803ab88811ba1a9e7e81070de5a0",
+  "model_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "dataset_revision": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2"
+}

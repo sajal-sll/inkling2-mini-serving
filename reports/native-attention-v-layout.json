@@ -1,0 +1,152 @@
+{
+  "run_id": "98f60c1d7c9a466ca20bf86008557942",
+  "counter_run_id": "8bfdb1831c754587a38d279b4b71b801",
+  "timing": [
+    {
+      "length": 8192,
+      "bf16_ms": 5.5424940625606975,
+      "fp8_original_ms": 6.742939671253998,
+      "fp8_transposed_ms": 15.731799268722535,
+      "bf16_recheck_ms": 5.541378177200233,
+      "original_rrmse": 0.02423735149204731,
+      "transposed_rrmse": 0.02423735149204731
+    },
+    {
+      "length": 32768,
+      "bf16_ms": 79.82147169846755,
+      "fp8_original_ms": 97.77873313210227,
+      "fp8_transposed_ms": 236.288115234375,
+      "bf16_recheck_ms": 79.8181415264423,
+      "original_rrmse": 0.024540245532989502,
+      "transposed_rrmse": 0.024540245532989502
+    }
+  ],
+  "counters": [
+    {
+      "metric": "gpu__time_duration.sum",
+      "label": "Profiled kernel duration",
+      "unit": "ms",
+      "fp8": 100.019456,
+      "transposed": 237.278848
+    },
+    {
+      "metric": "launch__registers_per_thread",
+      "label": "Registers per thread",
+      "unit": "register/thread",
+      "fp8": 242.0,
+      "transposed": 255.0
+    },
+    {
+      "metric": "launch__shared_mem_per_block",
+      "label": "Shared memory per block",
+      "unit": "Kbyte/block",
+      "fp8": 66.56,
+      "transposed": 66.56
+    },
+    {
+      "metric": "sm__warps_active.avg.pct_of_peak_sustained_active",
+      "label": "Achieved warp occupancy",
+      "unit": "%",
+      "fp8": 12.499648,
+      "transposed": 12.499847
+    },
+    {
+      "metric": "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+      "label": "Tensor pipeline active",
+      "unit": "%",
+      "fp8": 6.90305,
+      "transposed": 2.94095
+    },
+    {
+      "metric": "smsp__warps_eligible.avg.per_cycle_active",
+      "label": "Eligible warps per scheduler cycle",
+      "unit": "warp",
+      "fp8": 0.559751,
+      "transposed": 0.381175
+    },
+    {
+      "metric": "smsp__issue_active.avg.pct_of_peak_sustained_active",
+      "label": "Issue active",
+      "unit": "%",
+      "fp8": 37.240257,
+      "transposed": 27.816208
+    },
+    {
+      "metric": "dram__bytes.sum.per_second",
+      "label": "DRAM throughput",
+      "unit": "Gbyte/s",
+      "fp8": 46.822312,
+      "transposed": 19.9921
+    },
+    {
+      "metric": "lts__t_sector_hit_rate.pct",
+      "label": "L2 hit rate",
+      "unit": "%",
+      "fp8": 90.339432,
+      "transposed": 94.259966
+    },
+    {
+      "metric": "l1tex__throughput.avg.pct_of_peak_sustained_elapsed",
+      "label": "L1/TEX throughput",
+      "unit": "%",
+      "fp8": 54.429565,
+      "transposed": 66.576482
+    },
+    {
+      "metric": "l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum",
+      "label": "Shared-store bank conflicts",
+      "unit": "",
+      "fp8": 5756708903.0,
+      "transposed": 2467135887.0
+    },
+    {
+      "metric": "smsp__inst_executed_op_ldsm.sum",
+      "label": "Shared-memory load instructions",
+      "unit": "inst",
+      "fp8": 411189248.0,
+      "transposed": 411189248.0
+    },
+    {
+      "metric": "smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio",
+      "label": "MIO throttle per issued instruction",
+      "unit": "inst",
+      "fp8": 1.414823,
+      "transposed": 0.132343
+    },
+    {
+      "metric": "derived__local_spilling_requests",
+      "label": "Local spill requests",
+      "unit": "",
+      "fp8": 0.0,
+      "transposed": 412788736.0
+    },
+    {
+      "metric": "l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum",
+      "label": "Global-load sectors",
+      "unit": "sector",
+      "fp8": 2559366016.0,
+      "transposed": 28824079232.0
+    },
+    {
+      "metric": "l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum",
+      "label": "Global-load requests",
+      "unit": "",
+      "fp8": 259813760.0,
+      "transposed": 1801773440.0
+    },
+    {
+      "metric": "smsp__sass_inst_executed_op_global_ld.sum",
+      "label": "Executed global-load instructions",
+      "unit": "inst",
+      "fp8": 208415104.0,
+      "transposed": 1750374784.0
+    },
+    {
+      "metric": "smsp__average_warps_issue_stalled_long_scoreboard_per_issue_active.ratio",
+      "label": "Long-scoreboard stalls per issued instruction",
+      "unit": "inst",
+      "fp8": 0.600818,
+      "transposed": 2.485407
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "run_id": "7a63d5236851441d9b2a07d0e7fa1c21",
+  "metrics": [
+    {
+      "metric": "gpu__time_duration.sum",
+      "label": "Profiled kernel duration",
+      "unit": "ms",
+      "bf16_math": 81.45984,
+      "fp8_math": 99.672096,
+      "ratio": 1.2235734320126335
+    },
+    {
+      "metric": "launch__registers_per_thread",
+      "label": "Registers per thread",
+      "unit": "register/thread",
+      "bf16_math": 238.0,
+      "fp8_math": 242.0,
+      "ratio": 1.0168067226890756
+    },
+    {
+      "metric": "launch__shared_mem_per_block",
+      "label": "Shared memory per block",
+      "unit": "Kbyte/block",
+      "bf16_math": 66.56,
+      "fp8_math": 66.56,
+      "ratio": 1.0
+    },
+    {
+      "metric": "sm__warps_active.avg.pct_of_peak_sustained_active",
+      "label": "Achieved warp occupancy",
+      "unit": "%",
+      "bf16_math": 12.499563,
+      "fp8_math": 12.499648,
+      "ratio": 1.0000068002377362
+    },
+    {
+      "metric": "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+      "label": "Tensor pipeline active",
+      "unit": "%",
+      "bf16_math": 16.836503,
+      "fp8_math": 6.906511,
+      "ratio": 0.4102105407518414
+    },
+    {
+      "metric": "smsp__warps_eligible.avg.per_cycle_active",
+      "label": "Eligible warps per scheduler cycle",
+      "unit": "warp",
+      "bf16_math": 0.613704,
+      "fp8_math": 0.56044,
+      "ratio": 0.9132089737071943
+    },
+    {
+      "metric": "smsp__issue_active.avg.pct_of_peak_sustained_active",
+      "label": "Issue active",
+      "unit": "%",
+      "bf16_math": 41.589162,
+      "fp8_math": 37.265421,
+      "ratio": 0.8960368328652547
+    },
+    {
+      "metric": "dram__bytes.sum.per_second",
+      "label": "DRAM throughput",
+      "unit": "Gbyte/s",
+      "bf16_math": 57.477779,
+      "fp8_math": 46.969536,
+      "ratio": 0.8171772955945288
+    },
+    {
+      "metric": "lts__t_sector_hit_rate.pct",
+      "label": "L2 hit rate",
+      "unit": "%",
+      "bf16_math": 90.459041,
+      "fp8_math": 90.390723,
+      "ratio": 0.9992447631630319
+    },
+    {
+      "metric": "l1tex__throughput.avg.pct_of_peak_sustained_elapsed",
+      "label": "L1/TEX throughput",
+      "unit": "%",
+      "bf16_math": 46.229957,
+      "fp8_math": 54.456213,
+      "ratio": 1.1779421079712447
+    },
+    {
+      "metric": "l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum",
+      "label": "Shared-store bank conflicts",
+      "unit": "",
+      "bf16_math": 823026597.0,
+      "fp8_math": 5756708888.0,
+      "ratio": 6.994559968029806
+    },
+    {
+      "metric": "smsp__inst_executed_op_ldsm.sum",
+      "label": "Shared-memory load instructions",
+      "unit": "inst",
+      "bf16_math": 308391936.0,
+      "fp8_math": 411189248.0,
+      "ratio": 1.3333333333333333
+    },
+    {
+      "metric": "smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio",
+      "label": "MIO throttle per issued instruction",
+      "unit": "inst",
+      "bf16_math": 0.42393,
+      "fp8_math": 1.41521,
+      "ratio": 3.338310570141297
+    },
+    {
+      "metric": "derived__local_spilling_requests",
+      "label": "Local spill requests",
+      "unit": "",
+      "bf16_math": 0.0,
+      "fp8_math": 0.0,
+      "ratio": null
+    }
+  ],
+  "workload": "Identical batch-2 full causal 32768-token prefill, H24/KV8/D128, same FP8 KV, BF16 versus native FP8 matrix operands; 10-second warmup each, one profiled launch each, 38 replay passes, Nsight Compute 2025.3.1",
+  "caveats": "One capture per path. Clocks/cache left uncontrolled; no CTC metrics. Nsight-replayed time is separate from unprofiled sustained timing. Stall ratios are per issued instruction, not percentages of wall time. Counters support a shared-memory/MIO bottleneck hypothesis; no tuning intervention has yet established causality."
+}
