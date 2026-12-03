@@ -12,6 +12,16 @@ The selected native-FP8 prefill kernel improves measured 32K serving throughput 
 5–7%; isolated kernel gains are 44–49% versus BF16 attention math. This is an opt-in
 experimental serving path, with unchanged mixed-precision experts and dedicated decode.
 
+## Hardware targets
+
+| Target | Location | Stack |
+|---|---|---|
+| H100 (Modal) | repository root: `modal_*.py`, `configs/`, `reports/`, `tests/` | vLLM on Modal |
+| DGX Spark (GB10) | [`dgx-spark/`](dgx-spark/README.md) | SGLang, NVFP4, run locally |
+
+Everything else in this README covers the H100 work. The DGX Spark experiment is
+self-contained in `dgx-spark/` and has its own README and results.
+
 ## Start with the smoke test
 
 1. Clone `https://github.com/sajal-sll/inkling2-mini-serving` and enter the checkout.
