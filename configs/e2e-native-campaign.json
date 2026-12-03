@@ -1,0 +1,56 @@
+{
+  "validation_runs": {
+    "bf16math": "e63d253fd299438997ac727988f222e8",
+    "nativefp8": "379ba88c831749cdb496e156b0fface3"
+  },
+  "cells": [
+    {
+      "config": "configs/e2e-bf16math-2048-c16.json",
+      "attention_math": "bf16math",
+      "length": 2048,
+      "concurrency": 16
+    },
+    {
+      "config": "configs/e2e-nativefp8-2048-c16.json",
+      "attention_math": "nativefp8",
+      "length": 2048,
+      "concurrency": 16
+    },
+    {
+      "config": "configs/e2e-bf16math-8192-c16.json",
+      "attention_math": "bf16math",
+      "length": 8192,
+      "concurrency": 16
+    },
+    {
+      "config": "configs/e2e-nativefp8-8192-c16.json",
+      "attention_math": "nativefp8",
+      "length": 8192,
+      "concurrency": 16
+    },
+    {
+      "config": "configs/e2e-bf16math-32768-c16.json",
+      "attention_math": "bf16math",
+      "length": 32768,
+      "concurrency": 16
+    },
+    {
+      "config": "configs/e2e-nativefp8-32768-c16.json",
+      "attention_math": "nativefp8",
+      "length": 32768,
+      "concurrency": 16
+    },
+    {
+      "config": "configs/e2e-bf16math-32768-c64.json",
+      "attention_math": "bf16math",
+      "length": 32768,
+      "concurrency": 64
+    },
+    {
+      "config": "configs/e2e-nativefp8-32768-c64.json",
+      "attention_math": "nativefp8",
+      "length": 32768,
+      "concurrency": 64
+    }
+  ]
+}

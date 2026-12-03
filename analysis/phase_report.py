@@ -11,7 +11,7 @@ import re
 def category(name):
     if 'void humming<' in name:
         return 'expert_gemm'
-    if any(s in name for s in ['_rel_attention_kernel','_rel_decode_combine_kernel','_rel_verify_kernel']):
+    if any(s in name for s in ['_rel_attention_kernel','_rel_attention_native_fp8_kernel','_rel_decode_combine_kernel','_rel_verify_kernel']):
         return 'attention_core'
     if '_attn_prologue_kernel' in name:
         return 'attention_prologue_cache_write'

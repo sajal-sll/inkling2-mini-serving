@@ -6,8 +6,11 @@ for implementation boundaries, measured results, reproduction commands, and rema
 The model, datasets, and serving images are pinned; raw GPU traces live on the Modal
 Volume and are excluded from Git.
 
-Serving comparisons and native-FP8 attention microbenchmarks are separate experiments.
-The experimental attention kernels have not been integrated into production serving.
+The [academic report](reports/fp8-serving-study.md) describes the compatibility patches,
+kernel optimizations, negative results, and completed experimental vLLM integration.
+The selected native-FP8 prefill kernel improves measured 32K serving throughput by
+5–7%; isolated kernel gains are 44–49% versus BF16 attention math. This is an opt-in
+experimental serving path, with unchanged mixed-precision experts and dedicated decode.
 
 ## Start with the smoke test
 

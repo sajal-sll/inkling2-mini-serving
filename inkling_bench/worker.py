@@ -130,7 +130,9 @@ def execute(config, prepared, output):
         if config.get("engine") != "vllm" or config.get("kv_cache_dtype") != "fp8_e4m3" or config.get("experimental_fp8_path"):
             raise ValueError("Experimental vLLM path requires vLLM FP8 E4M3 only")
         from inkling_bench.vllm_fp8_adapter import install
-        experimental_patches = install()
+        experimental_patches = install(native_attention=config.get('native_fp8_attention',False))
+    elif config.get('native_fp8_attention'):
+        raise ValueError('Native FP8 attention requires the experimental vLLM FP8-cache adapter')
     if config.get("experimental_fp8_path"):
         if config.get("engine") != "sglang" or (config.get("experimental_fp8_path") != "bf16_control" and config.get("kv_cache_dtype") != "fp8_e4m3"):
             raise ValueError("Experimental FA4 patch requires SGLang FP8 E4M3 cache")
@@ -156,6 +158,8 @@ def execute(config, prepared, output):
     metadata["source_sha256"] = {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
                                   for p in Path(__file__).parent.glob("*.py")}
     engine_env = dict(os.environ, OMP_NUM_THREADS=str(config.get("omp_num_threads", 8)))
+    if config.get('native_fp8_attention'):
+        engine_env['TRITON_CACHE_DIR']='/tmp/inkling-native-serving-triton'
     metadata["omp_num_threads"] = engine_env["OMP_NUM_THREADS"]
     metadata["commands"] = [command(config, manifest, 8000 + index) for index in range(replicas)]
     metadata["topology"] = probe_topology()
@@ -284,6 +288,15 @@ def execute(config, prepared, output):
                     process.wait()
         stop.set()
         monitor.join(timeout=10)
+        if config.get('native_fp8_attention'):
+            audits=[]
+            for path in Path(engine_env['TRITON_CACHE_DIR']).rglob('*native_fp8*.ptx'):
+                ptx=path.read_text()
+                instructions=sorted(set(line.strip() for line in ptx.splitlines() if 'mma' in line and 'e4m3' in line))
+                audits.append(dict(file=path.name,sha256=hashlib.sha256(ptx.encode()).hexdigest(),fp8_mma_instructions=instructions))
+            (output/'native-kernel-audit.json').write_text(json.dumps(dict(compiled_native_kernels=audits,
+                fp8_mma_verified=any(a['fp8_mma_instructions'] for a in audits),
+                limitation='Compilation evidence; separate CUDA trace is required to measure execution share.'),indent=2))
 
 
 if __name__ == "__main__":
